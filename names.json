@@ -1,3 +1,914 @@
+{
+  "disclaimer": "Most of these calques are non-Tolkien-attested combinations and may utilise Neo-Quenya (ᴺQ). They are poetic and interpretive semantic calques, intended to preserve the original names' underlying meanings and associations through Quenya vocabulary and naming conventions. The titles accompanying the Quenya names are poetic interpretations, not necessarily literal translations. They aim to preserve the original meaning as closely as possible while producing aesthetically pleasing names.",
+  "names": [
+    {
+      "name": "Liam",
+      "origin": "William → Wilhelm; Germanic: wil [will, desire, resolve] + helm [helmet, protection].",
+      "originalMeaning": "Strong-willed warrior or guardian.",
+      "equivalents": [
+        {
+          "name": "Indovarno",
+          "interpretation": "Willful Protector",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "indo",
+              "partOfSpeech": "n.",
+              "meaning": "will, resolve, inner thought"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "varno",
+              "partOfSpeech": "n.",
+              "meaning": "protector, guardian; Neo-Quenya formation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fiona",
+      "origin": "Irish; fionn [fair, white, bright].",
+      "originalMeaning": "Fair, pure, white.",
+      "equivalents": [
+        {
+          "name": "Vanyiel",
+          "aliases": [
+            "Vaniel"
+          ],
+          "interpretation": "Fair Daughter / Daughter of Beauty",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "vanya",
+              "partOfSpeech": "adj.",
+              "meaning": "fair, beautiful"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "feminine name-forming element",
+              "meaning": "daughter of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jack",
+      "origin": "English; derived from John, of Hebrew origin.",
+      "originalMeaning": "God is gracious.",
+      "equivalents": [
+        {
+          "name": "Eruraino",
+          "interpretation": "God is Gracious",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "raina",
+              "partOfSpeech": "adj.",
+              "meaning": "smiling, gracious"
+            },
+            {
+              "language": "Q.",
+              "form": "-o",
+              "partOfSpeech": "masculine name-forming ending",
+              "meaning": "masculine name ending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alicia",
+      "origin": "Alice; Germanic origin.",
+      "originalMeaning": "Noble, of noble kind.",
+      "equivalents": [
+        {
+          "name": "Aratiel",
+          "interpretation": "Noble Daughter",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "arata",
+              "partOfSpeech": "adj.",
+              "meaning": "noble, exalted, lofty"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "feminine name-forming element",
+              "meaning": "daughter of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Khairin",
+      "origin": "Arabic; from khayr (خَيْر).",
+      "originalMeaning": "Goodness, virtue, beneficence.",
+      "equivalents": [
+        {
+          "name": "Márallë",
+          "interpretation": "She Who Embodies Goodness",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "mára",
+              "partOfSpeech": "adj.",
+              "meaning": "good, proper"
+            },
+            {
+              "language": "Q.",
+              "form": "-llë",
+              "partOfSpeech": "feminine agental suffix",
+              "meaning": "feminine agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jan",
+      "origin": "Germanic form of Johannes; Hebrew origin.",
+      "originalMeaning": "Graced by God.",
+      "equivalents": [
+        {
+          "name": "Eruanna",
+          "interpretation": "Gift of God",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "anna",
+              "partOfSpeech": "n.",
+              "meaning": "gift"
+            }
+          ]
+        },
+        {
+          "name": "Erulissë",
+          "interpretation": "Graced By God",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "lissë",
+              "partOfSpeech": "n.",
+              "meaning": "grace, of grace"
+            }
+          ],
+          "notes": "Both constructions are Tolkien-attested. Erulissë, meaning '[God's] Grace', appears in early drafts of Aia María, Tolkien's translation of the Ave Maria prayer (VT43/27–28). It is a compound of Eru 'God' and lissë² 'grace'. In later drafts, this name was replaced by Eruanna. Erulissë is attested only in the instrumental form erulissenen, meaning '[by means] of [God's] grace'."
+        }
+      ]
+    },
+    {
+      "name": "Benjamin",
+      "origin": "Hebrew; binyamin [son of the right hand].",
+      "originalMeaning": "Son of the right hand; traditionally associated with the youngest son.",
+      "equivalents": [
+        {
+          "name": "Foryion",
+          "interpretation": "Son Of The Right Hand",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "forya",
+              "partOfSpeech": "adj.",
+              "meaning": "right [hand], dexter"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ],
+          "notes": "There are no clear Tolkien adjective-to-patronymic name constructions; treat this as a Neo-Quenya combination."
+        }
+      ]
+    },
+    {
+      "name": "Aria",
+      "origin": "Italian / Persian.",
+      "originalMeaning": "Air, song, melody.",
+      "equivalents": [
+        {
+          "name": "Súrië",
+          "interpretation": "She Who Is The Wind",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "súrë",
+              "partOfSpeech": "n.",
+              "meaning": "wind, breeze"
+            },
+            {
+              "language": "Q.",
+              "form": "-ië",
+              "partOfSpeech": "suffix",
+              "meaning": "abstract noun, adverb"
+            }
+          ]
+        },
+        {
+          "name": "Lindalë",
+          "interpretation": "She Who Is Music",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lindalë",
+              "partOfSpeech": "n.",
+              "meaning": "music, singing, song"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Simon",
+      "origin": "Hebrew; Shim'on.",
+      "originalMeaning": "God has heard; he who has heard.",
+      "equivalents": [
+        {
+          "name": "Hlárion",
+          "interpretation": "Son of Hearing",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "#hlar-",
+              "partOfSpeech": "v.",
+              "meaning": "to hear"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Hlárro",
+          "interpretation": "He Who Hears",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "#hlar-",
+              "partOfSpeech": "v.",
+              "meaning": "to hear"
+            },
+            {
+              "language": "Q.",
+              "form": "-r(o)",
+              "partOfSpeech": "agental suffix",
+              "meaning": "doer, agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faizaan",
+      "aliases": [
+        "Faizan"
+      ],
+      "origin": "Arabic.",
+      "originalMeaning": "Abundance, beneficence, generosity, prosperity.",
+      "equivalents": [
+        {
+          "name": "Almion",
+          "interpretation": "Son Of The Prosperous",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "alma",
+              "partOfSpeech": "n.",
+              "meaning": "prosperity, good fortune, wealth"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Failando",
+          "interpretation": "One Who Is Generous",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "faila",
+              "partOfSpeech": "adj.",
+              "meaning": "fair-minded, just, generous"
+            },
+            {
+              "language": "Q.",
+              "form": "-ndo",
+              "partOfSpeech": "suffix",
+              "meaning": "(masculine) agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Haikal",
+      "origin": "Arabic; haykal.",
+      "originalMeaning": "Temple, shrine, sanctuary, sacred structure.",
+      "equivalents": [
+        {
+          "name": "Ainassendil",
+          "interpretation": "One Devoted to the Shrine",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "ainas (*ainass-)",
+              "partOfSpeech": "n.",
+              "meaning": "hallow, fane, *shrine, holy place, sanctuary"
+            },
+            {
+              "language": "Q.",
+              "form": "-(n)dil",
+              "partOfSpeech": "suffix",
+              "meaning": "friend, lover, one devoted to"
+            }
+          ]
+        },
+        {
+          "name": "Ainasson",
+          "interpretation": "Son of the Temple",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "ainas (*ainass-)",
+              "partOfSpeech": "n.",
+              "meaning": "hallow, fane, *shrine, holy place, sanctuary"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "masculine patronymic",
+              "meaning": "son of, associated with"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zachariah",
+      "aliases": [
+        "Zach"
+      ],
+      "origin": "Hebrew; zakar [to remember] + Yah [God].",
+      "originalMeaning": "God remembers.",
+      "equivalents": [
+        {
+          "name": "Erurennion",
+          "aliases": [
+            "Rennion"
+          ],
+          "interpretation": "Son Of The Remembrance",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "ren-",
+              "partOfSpeech": "proposed verbal root",
+              "meaning": "to remember"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Eruenyalion",
+          "interpretation": "God Has Remembered",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "God"
+            },
+            {
+              "language": "Q.",
+              "form": "enyal-",
+              "partOfSpeech": "v.",
+              "meaning": "to recall, remember"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "masculine/patronymic name-forming suffix",
+              "meaning": "masculine or patronymic name-forming element"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ayyan",
+      "origin": "Arabic; أَيَّان (ayyān).",
+      "originalMeaning": "Time, era, moment.",
+      "equivalents": [
+        {
+          "name": "Yénion",
+          "interpretation": "Son Of The Era",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "yén",
+              "partOfSpeech": "n.",
+              "meaning": "long Elvish year, 144 solar years; age, era"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Lúmion",
+          "interpretation": "Son Of Time",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lúmë",
+              "partOfSpeech": "n.",
+              "meaning": "time, period of time, hour"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Beatrice",
+      "origin": "Latin / Roman; Viatrix [female voyager, traveller] / Beatrix [she who brings happiness, bringer of joy].",
+      "originalMeaning": "Female voyager or traveller; alternatively, she who brings happiness.",
+      "equivalents": [
+        {
+          "name": "Lelyallë",
+          "interpretation": "She Who Travels",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lelya-",
+              "partOfSpeech": "v.",
+              "meaning": "to travel, proceed, go"
+            },
+            {
+              "language": "Q.",
+              "form": "-llë",
+              "partOfSpeech": "feminine agental suffix",
+              "meaning": "feminine agent"
+            }
+          ]
+        },
+        {
+          "name": "Tulalassellë",
+          "interpretation": "She Who Brings Happiness",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "tul-",
+              "partOfSpeech": "v.",
+              "meaning": "to come, bring, carry, fetch"
+            },
+            {
+              "language": "Q.",
+              "form": "alassë",
+              "partOfSpeech": "n.",
+              "meaning": "happiness, joy, merriment"
+            },
+            {
+              "language": "Q.",
+              "form": "-llë",
+              "partOfSpeech": "feminine agental suffix",
+              "meaning": "feminine agent"
+            }
+          ],
+          "notes": "Tulalassellë is a speculative formation. A feminine agental suffix normally derives an agent from a verbal base. Treat this as a Neo-Quenya compound."
+        }
+      ]
+    },
+    {
+      "name": "Alexander",
+      "origin": "Greek; Alexandros.",
+      "originalMeaning": "Defender or protector of men.",
+      "equivalents": [
+        {
+          "name": "Atanvarno",
+          "interpretation": "Protector of Man",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "atan",
+              "partOfSpeech": "n.",
+              "meaning": "Man, human being"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "varno",
+              "partOfSpeech": "n.",
+              "meaning": "protector, guardian; Neo-Quenya formation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "William",
+      "origin": "Germanic; wil [will, desire, resolve] + helm [helmet, protection].",
+      "originalMeaning": "Willful protector; strong-willed guardian.",
+      "equivalents": [
+        {
+          "name": "Indovarno",
+          "interpretation": "Willful Protector",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "indo",
+              "partOfSpeech": "n.",
+              "meaning": "will, resolve, inner thought"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "varno",
+              "partOfSpeech": "n.",
+              "meaning": "protector, guardian; Neo-Quenya formation"
+            }
+          ],
+          "notes": "The same construction used for Liam."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/william"
+      }
+    },
+    {
+      "name": "Henry",
+      "origin": "Germanic; from Heimirich, composed of heim [home] + rih [ruler, king].",
+      "originalMeaning": "Home ruler.",
+      "equivalents": [
+        {
+          "name": "Marcáno",
+          "interpretation": "Ruler of the Home",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "mar",
+              "partOfSpeech": "n.",
+              "meaning": "home, dwelling, habitation"
+            },
+            {
+              "language": "Q.",
+              "form": "cáno",
+              "partOfSpeech": "n.",
+              "meaning": "commander, chieftain, ruler, governor"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The short form mar is used as the first element."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/henry",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-1556996255.html",
+          "https://www.eldamo.org/content/words/word-1755704227.html"
+        ]
+      }
+    },
+    {
+      "name": "Frederick",
+      "origin": "Old German; fridu [peace] + rih [ruler, king].",
+      "originalMeaning": "Peaceful ruler.",
+      "equivalents": [
+        {
+          "name": "Rainécáno",
+          "interpretation": "Peaceful Ruler",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "rainë",
+              "partOfSpeech": "n.",
+              "meaning": "peace, good will"
+            },
+            {
+              "language": "Q.",
+              "form": "cáno",
+              "partOfSpeech": "n.",
+              "meaning": "commander, chieftain, ruler, governor"
+            }
+          ],
+          "notes": "Neo-Quenya compound. rainë is Tolkien-attested for peace and good will."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/frederick",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-249436201.html",
+          "https://www.eldamo.org/content/words/word-1755704227.html"
+        ]
+      }
+    },
+    {
+      "name": "Albert",
+      "origin": "Germanic; from Adalbert, composed of adal [noble] + beraht [bright].",
+      "originalMeaning": "Noble and bright.",
+      "equivalents": [
+        {
+              "language": "Q.",
+              "form": "arata",
+              "partOfSpeech": "adj.",
+              "meaning": "high, noble, exalted, lofty"
+            },
+            {
+              "language": "Q.",
+              "form": "calima",
+              "partOfSpeech": "adj.",
+              "meaning": "bright, luminous"
+            }
+          ],
+          "notes": "Neo-Quenya combination of two Tolkien-attested adjectives."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/albert",
+        "eldamo": [
+          "https://www.eldamo.org/content/words/word-3761191357.html",
+          "https://www.eldamo.org/content/words/word-2383721897.html"
+        ]
+      }
+    },
+    {
+      "name": "Robert",
+      "origin": "Germanic; from Hrodebert, composed of hruod [fame] + beraht [bright].",
+      "originalMeaning": "Bright fame.",
+      "equivalents": [
+        {
+          "name": "Alcarcalima",
+          "interpretation": "Bright Glory",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alcar",
+              "partOfSpeech": "n.",
+              "meaning": "glory, splendour, radiance, brilliance"
+            },
+            {
+              "language": "Q.",
+              "form": "calima",
+              "partOfSpeech": "adj.",
+              "meaning": "bright, luminous"
+            }
+          ],
+          "notes": "Neo-Quenya compound. alcar represents the idea of fame through glory and renown."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/robert",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-2464648865.html",
+          "https://www.eldamo.org/content/words/word-2383721897.html"
+        ]
+      }
+    },
+    {
+      "name": "Edmund",
+      "origin": "Old English; ead [wealth, fortune] + mund [protection].",
+      "originalMeaning": "Rich protection.",
+      "equivalents": [
+        {
+          "name": "Alyacauma",
+          "interpretation": "Wealthy Protection",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alya",
+              "partOfSpeech": "adj.",
+              "meaning": "rich, prosperous, abundant, blessed"
+            },
+            {
+              "language": "Q.",
+              "form": "cauma",
+              "partOfSpeech": "n.",
+              "meaning": "protection, shelter, shield"
+            }
+          ],
+          "notes": "Neo-Quenya compound. This represents protection associated with prosperity or wealth."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/edmund",
+        "eldamo": [
+          "https://eldamo.org/content/word-indexes/words-q.html",
+          "https://www.eldamo.org/content/words/word-776340551.html"
+        ]
+      }
+    },
+    {
+      "name": "Alfred",
+      "origin": "Old English; Ælfræd, composed of ælf [elf] + ræd [counsel, advice].",
+      "originalMeaning": "Elf counsel.",
+      "equivalents": [
+        {
+          "name": "Eldasanwë",
+          "interpretation": "Counsel of the Elves",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Elda",
+              "partOfSpeech": "n.",
+              "meaning": "Elf, one of the Star-folk"
+            },
+            {
+              "language": "Q.",
+              "form": "sanwë",
+              "partOfSpeech": "n.",
+              "meaning": "thought, an act of thinking"
+            }
+          ],
+          "notes": "Neo-Quenya compound and semantic approximation. sanwë means thought rather than counsel or advice directly."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/alfred",
+        "eldamo": [
+          "https://www.eldamo.org/content/word-indexes/words-q.html"
+        ]
+      }
+    },
+    {
+      "name": "Arnold",
+      "origin": "Germanic; arn [eagle] + walt [power, authority].",
+      "originalMeaning": "Eagle power.",
+      "equivalents": [
+        {
+          "name": "Sorontúrë",
+          "interpretation": "Eagle of Power",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "soron",
+              "partOfSpeech": "n.",
+              "meaning": "eagle"
+            },
+            {
+              "language": "Q.",
+              "form": "#túrë",
+              "partOfSpeech": "n.",
+              "meaning": "might, mastery"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The late Quenya túrë carries the sense of might or mastery; its earlier forms also have the meaning power."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/arnold",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-1250275655.html",
+          "https://eldamo.org/content/words/word-3387722417.html"
+        ]
+      }
+    },
+    {
+      "name": "Bernard",
+      "origin": "Old German; bern [bear] + hart [hard, firm, brave, hardy].",
+      "originalMeaning": "Brave as a bear; bear-hard.",
+      "equivalents": [
+        {
+          "name": "Morcoverya",
+          "interpretation": "Bear of Courage",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "morco",
+              "partOfSpeech": "n.",
+              "meaning": "bear"
+            },
+            {
+              "language": "ᴹQ.",
+              "form": "verya",
+              "partOfSpeech": "adj.",
+              "meaning": "bold, brave"
+            }
+          ],
+          "notes": "Neo-Quenya compound using Middle Quenya vocabulary."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/bernard",
+        "eldamo": [
+          "https://www.eldamo.org/content/word-indexes/words-nq.html",
+          "https://eldamo.org/content/words/word-3038736645.html"
+        ]
+      }
+    },
+    {
+      "name": "Conrad",
+      "origin": "Old German; kuoni [brave] + rat [counsel, advice].",
+      "originalMeaning": "Brave counsel.",
+      "equivalents": [
+        {
+          "name": "Veryasanwë",
+          "interpretation": "Bold Counsel",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "verya",
+              "partOfSpeech": "adj.",
+              "meaning": "bold, brave"
+            },
+            {
+              "language": "Q.",
+              "form": "sanwë",
+              "partOfSpeech": "n.",
+              "meaning": "thought, an act of thinking"
+            }
+          ],
+          "notes": "Neo-Quenya compound and semantic approximation. sanwë represents thought or consideration rather than counsel directly."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/conrad",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-3038736645.html",
+          "https://www.eldamo.org/content/word-indexes/words-q.html"
+        ]
+      }
+    },
+    {
+      "name": "Ludwig",
+      "origin": "Germanic; from Hludwig, composed of hlut [famous, loud] + wig [war, battle].",
+      "originalMeaning": "Famous in battle.",
+      "equivalents": [
+        {
+          "name": "Alcarohtar",
+          "interpretation": "Glorious Warrior",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alcar",
+              "partOfSpeech": "n.",
+              "meaning": "glory, splendour, radiance, brilliance"
+            },
+            {
+              "language": "Q.",
+              "form": "ohtar",
+              "partOfSpeech": "n.",
+              "meaning": "warrior"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The construction preserves the association between fame, glory and battle."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/ludwig",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-2464648865.html",
+          "https://eldamo.org/content/words/word-1659068133.html"
+        ]
+      }
+    },
+    {
+      "name": "Daniel",
       "origin": "Hebrew; Daniyyel, from din [to judge] + El [God].",
       "originalMeaning": "God is my judge.",
       "equivalents": [
@@ -42,7 +953,7 @@
       "originalMeaning": "Who is like God?",
       "equivalents": [
         {
-          "name": "Manveru",
+          "name": "ManveEru",
           "interpretation": "Who Is Like God?",
           "components": [
             {
@@ -55,3 +966,344 @@
               "language": "Q.",
               "form": "ve",
               "partOfSpeech": "preposition",
+              "meaning": "as, like"
+            },
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "The One, God"
+            }
+          ],
+          "notes": "Neo-Quenya phrase-name. It preserves the rhetorical question in the Hebrew name; the elements are joined for use as a personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/michael",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-3323631173.html",
+          "https://www.eldamo.org/content/word-indexes/words-q.html"
+        ]
+      }
+    },
+    {
+      "name": "Gabriel",
+      "origin": "Hebrew; Gavri'el, from gever [strong man, hero] + El [God].",
+      "originalMeaning": "God is my strong man; God is my hero.",
+      "equivalents": [
+        {
+          "name": "Eruastaldo",
+          "interpretation": "God's Valiant One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "The One, God"
+            },
+            {
+              "language": "Q.",
+              "form": "astaldo",
+              "partOfSpeech": "adj.",
+              "meaning": "stalwart, brave"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The form combines Eru with astaldo, preserving the heroic and strong association of the original name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/gabriel",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-3323631173.html",
+          "https://eldamo.org/content/words/word-231690659.html"
+        ]
+      }
+    },
+    {
+      "name": "Samuel",
+      "origin": "Hebrew; Shemu'el.",
+      "originalMeaning": "Name of God; also traditionally interpreted as God has heard.",
+      "equivalents": [
+        {
+          "name": "Eruessë",
+          "interpretation": "Name of God",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "The One, God"
+            },
+            {
+              "language": "Q.",
+              "form": "essë",
+              "partOfSpeech": "n.",
+              "meaning": "name"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The name-of-God interpretation is chosen here; Samuel also has a long-standing alternative interpretation, 'God has heard'."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/samuel",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-2808635967.html",
+          "https://eldamo.org/content/words/word-3323631173.html"
+        ]
+      }
+    },
+    {
+      "name": "David",
+      "origin": "Hebrew; Dawid, from dod [beloved, dear].",
+      "originalMeaning": "Beloved; dear one.",
+      "equivalents": [
+        {
+          "name": "Melda",
+          "interpretation": "Beloved One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "melda",
+              "partOfSpeech": "adj.",
+              "meaning": "dear, beloved"
+            }
+          ],
+          "notes": "Neo-Quenya use of a Tolkien-attested adjective as a personal name. The form itself means beloved/dear; it is not a Tolkien-attested personal name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/david",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-3417752301.html",
+          "https://www.eldamo.org/intro-quenya/eldamo-intro-quenya-02.html"
+        ]
+      }
+    },
+    {
+      "name": "Theodore",
+      "origin": "Greek; Theodoros, from theos [god] + doron [gift].",
+      "originalMeaning": "Gift of God.",
+      "equivalents": [
+        {
+          "name": "Eruanna",
+          "interpretation": "Gift of God",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "The One, God"
+            },
+            {
+              "language": "Q.",
+              "form": "anna",
+              "partOfSpeech": "n.",
+              "meaning": "gift; a thing handed or brought to someone"
+            }
+          ],
+          "notes": "Neo-Quenya compound using Tolkien-attested vocabulary. Eruanna is also used as an equivalent for Jan; the same Quenya construction can represent more than one source name."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/theodore",
+        "eldamo": [
+          "https://www.eldamo.org/content/words/word-3323631173.html",
+          "https://www.eldamo.org/content/words/word-3547079839.html"
+        ]
+      }
+    },
+    {
+      "name": "Nicholas",
+      "origin": "Greek; Nikolaos, from nikē [victory] + laos [people].",
+      "originalMeaning": "Victory of the people.",
+      "equivalents": [
+        {
+          "name": "Liëtúrë",
+          "interpretation": "Victory of the People",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "lië",
+              "partOfSpeech": "n.",
+              "meaning": "people, folk"
+            },
+            {
+              "language": "Q.",
+              "form": "#túrë",
+              "partOfSpeech": "n.",
+              "meaning": "mastery, victory; late Quenya glossed *might, mastery"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The elements are Tolkien-attested, though this exact compound is not."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/nicholas",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-399279737.html",
+          "https://www.eldamo.org/content/words/word-3387722417.html"
+        ]
+      }
+    },
+    {
+      "name": "Philip",
+      "origin": "Greek; Philippos, from philos [friend, lover] + hippos [horse].",
+      "originalMeaning": "Friend of horses; lover of horses.",
+      "equivalents": [
+        {
+          "name": "Roccomeldo",
+          "interpretation": "Friend of Horses",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "rocco",
+              "partOfSpeech": "n.",
+              "meaning": "horse"
+            },
+            {
+              "language": "Q.",
+              "form": "#meldo",
+              "partOfSpeech": "n.",
+              "meaning": "friend, lover"
+            }
+          ],
+          "notes": "Neo-Quenya compound using Tolkien-attested vocabulary. The form #meldo is cited as a noun meaning friend or lover."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/philip",
+        "eldamo": [
+          "https://www.eldamo.org/content/words/word-2952848001.html",
+          "https://eldamo.org/content/words/word-3970214129.html"
+        ]
+      }
+    },
+    {
+      "name": "Victor",
+      "origin": "Latin; victor, an agent noun from vincere [to conquer].",
+      "originalMeaning": "Victor; conqueror.",
+      "equivalents": [
+        {
+          "name": "Turo",
+          "interpretation": "Victor; Conqueror",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "turo",
+              "partOfSpeech": "n. / name-element",
+              "meaning": "master, victor, lord"
+            }
+          ],
+          "notes": "Uses a Middle Quenya form from the Etymologies meaning master, victor or lord. This is an older conceptual layer (ᴹQ.), not a late Quenya personal name.",
+          "sources": {
+            "nameOrigin": "https://www.behindthename.com/name/victor",
+            "eldamo": [
+              "https://eldamo.org/content/words/word-2427731641.html",
+              "https://eldamo.org/content/word-334290497.html"
+            ]
+          }
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/victor",
+        "eldamo": [
+          "https://eldamo.org/content/word-334290497.html",
+          "https://www.eldamo.org/content/word-1853143869.html"
+        ]
+      }
+    },
+    {
+      "name": "Felix",
+      "origin": "Latin; felix [lucky, fortunate, successful].",
+      "originalMeaning": "Lucky; fortunate; successful.",
+      "equivalents": [
+        {
+          "name": "Alassëa",
+          "interpretation": "Joyful; Fortunate in Spirit",
+          "components": [
+            {
+              "language": "ᴺQ.",
+              "form": "!alassëa",
+              "partOfSpeech": "adj.",
+              "meaning": "joyful, happy, merry"
+            }
+          ],
+          "notes": "Neo-Quenya semantic adaptation. alassëa means joyful or happy, not luck itself; the equivalent preserves the favourable, fortunate association rather than the exact Latin sense.",
+          "sources": {
+            "nameOrigin": "https://www.behindthename.com/name/felix",
+            "eldamo": [
+              "https://www.eldamo.org/content/category-indexes/categories-nq.html",
+              "https://www.eldamo.org/content/vocabulary-indexes/vocabulary-words-nq.html"
+            ]
+          }
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/felix",
+        "eldamo": [
+          "https://www.eldamo.org/content/word-indexes/words-q.html",
+          "https://www.eldamo.org/content/category-indexes/categories-nq.html"
+        ]
+      }
+    },
+    {
+      "name": "Marcus",
+      "origin": "Ancient Roman; a praenomen probably derived from the name of Mars, the Roman god of war.",
+      "originalMeaning": "Traditionally associated with Mars and warfare; the derivation is probable rather than certain.",
+      "equivalents": [
+        {
+          "name": "Ohtar",
+          "interpretation": "Warrior",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "ohtar",
+              "partOfSpeech": "n.",
+              "meaning": "warrior"
+            }
+          ],
+          "notes": "Associative Neo-Quenya equivalent, not a direct etymological calque. The origin of Marcus is uncertain, though it is probably connected with Mars; Ohtar preserves the martial association without claiming that the name literally means 'warrior'."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/marcus",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-1659068133.html"
+        ]
+      }
+    },
+    {
+      "name": "Olaf",
+      "origin": "Old Norse; Áleifr, from anu [ancestor] + leif [inheritance, legacy].",
+      "originalMeaning": "Ancestor's descendant; heir or descendant of the ancestors.",
+      "equivalents": [
+        {
+          "name": "Nossëyondo",
+          "interpretation": "Descendant of the Kindred",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "nos(së)",
+              "partOfSpeech": "n.",
+              "meaning": "kindred, family"
+            },
+            {
+              "language": "Q.",
+              "form": "yondo",
+              "partOfSpeech": "n.",
+              "meaning": "son, male descendant"
+            }
+          ],
+          "notes": "Neo-Quenya compound. It interprets the ancestral element through nos(së) 'kindred, family' and yondo 'son, descendant'; it is not a literal word-for-word translation of the Old Norse elements."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/olaf",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-1052679397.html",
+          "https://eldamo.org/content/words/word-2449672867.html"
+        ]
+      }
+    }
+  ]
+}
