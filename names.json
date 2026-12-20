@@ -654,6 +654,10 @@
       "originalMeaning": "Noble and bright.",
       "equivalents": [
         {
+          "name": "Aratacalima",
+          "interpretation": "Noble Brightness",
+          "components": [
+            {
               "language": "Q.",
               "form": "arata",
               "partOfSpeech": "adj.",
