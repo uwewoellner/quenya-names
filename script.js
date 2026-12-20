@@ -17,12 +17,22 @@ async function findName() {
             )
         );
 
-        if (result) {
-            alert("Found: " + result.name);
-        } else {
-            alert("Sorry, that name isn't in our database yet.");
-        }
+      const resultDiv = document.getElementById("result");
 
+if (result) {
+    resultDiv.innerHTML = `
+        <h2>${result.name}</h2>
+        <p><strong>Origin:</strong> ${result.origin}</p>
+        <p><strong>Original meaning:</strong> ${result.originalMeaning}</p>
+        <h3>Quenya equivalents</h3>
+        ${result.equivalents.map(equivalent => `
+            <h4>${equivalent.name}</h4>
+            <p><em>${equivalent.interpretation}</em></p>
+        `).join("")}
+    `;
+} else {
+    resultDiv.innerHTML = "<p>Sorry, that name isn't in our database yet.</p>";
+}
     } catch (error) {
         alert("Something went wrong while loading the database.");
         console.error(error);
