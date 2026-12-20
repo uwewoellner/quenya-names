@@ -1,0 +1,522 @@
+{
+  "names": [
+    {
+      "name": "Liam",
+      "origin": "Germanic",
+      "etymology": "William → Wilhelm; wil (will, desire, resolve) + helm (helmet, protection).",
+      "originalMeaning": "Strong-willed warrior or guardian.",
+      "equivalents": [
+        {
+          "name": "Indovarno",
+          "interpretation": "Willful Protector",
+          "components": [
+            {
+              "form": "indo",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "will, resolve, inner thought"
+            },
+            {
+              "form": "varno",
+              "language": "ᴺQ.",
+              "partOfSpeech": "noun",
+              "meaning": "protector, guardian"
+            }
+          ],
+          "notes": "varno is a Neo-Quenya formation."
+        }
+      ]
+    },
+    {
+      "name": "Fiona",
+      "origin": "Irish",
+      "etymology": "fionn (fair, white, bright).",
+      "originalMeaning": "Fair, pure, white.",
+      "equivalents": [
+        {
+          "name": "Vanyiel",
+          "aliases": ["Vaniel"],
+          "interpretation": "Fair Daughter / Daughter of Beauty",
+          "components": [
+            {
+              "form": "vanya",
+              "language": "Q.",
+              "partOfSpeech": "adjective",
+              "meaning": "fair, beautiful"
+            },
+            {
+              "form": "-iel",
+              "language": "Q.",
+              "partOfSpeech": "feminine name-forming element",
+              "meaning": "daughter of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jack",
+      "origin": "English; derived from John, Hebrew origin",
+      "etymology": "Traditionally associated with the meaning 'God is gracious'.",
+      "originalMeaning": "God is gracious.",
+      "equivalents": [
+        {
+          "name": "Eruraino",
+          "interpretation": "God is Gracious",
+          "components": [
+            {
+              "form": "Eru",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "God"
+            },
+            {
+              "form": "raina",
+              "language": "Q.",
+              "partOfSpeech": "adjective",
+              "meaning": "smiling, gracious"
+            },
+            {
+              "form": "-o",
+              "language": "Q.",
+              "partOfSpeech": "masculine name-forming ending",
+              "meaning": "masculine name ending"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Alicia",
+      "origin": "Germanic",
+      "etymology": "Derived from Alice; associated with noble, of noble kind.",
+      "originalMeaning": "Noble, of noble kind.",
+      "equivalents": [
+        {
+          "name": "Aratiel",
+          "interpretation": "Noble Daughter",
+          "components": [
+            {
+              "form": "arata",
+              "language": "Q.",
+              "partOfSpeech": "adjective",
+              "meaning": "noble, exalted, lofty"
+            },
+            {
+              "form": "-iel",
+              "language": "Q.",
+              "partOfSpeech": "feminine name-forming element",
+              "meaning": "daughter of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Khairin",
+      "origin": "Arabic",
+      "etymology": "khayr (خَيْر; goodness, virtue, beneficence).",
+      "originalMeaning": "Goodness, virtue, beneficence.",
+      "equivalents": [
+        {
+          "name": "Márallë",
+          "interpretation": "She Who Embodies Goodness",
+          "components": [
+            {
+              "form": "mára",
+              "language": "Q.",
+              "partOfSpeech": "adjective",
+              "meaning": "good, proper"
+            },
+            {
+              "form": "-llë",
+              "language": "Q.",
+              "partOfSpeech": "feminine agental suffix",
+              "meaning": "feminine agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jan",
+      "origin": "Germanic form of Johannes; Hebrew origin",
+      "etymology": "Related to John; graced by God.",
+      "originalMeaning": "Graced by God.",
+      "equivalents": [
+        {
+          "name": "Eruanna",
+          "interpretation": "Gift of God",
+          "components": [
+            {
+              "form": "Eru",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "God"
+            },
+            {
+              "form": "anna",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "gift"
+            }
+          ]
+        },
+        {
+          "name": "Erulissë",
+          "interpretation": "Graced by God",
+          "components": [
+            {
+              "form": "Eru",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "God"
+            },
+            {
+              "form": "lissë",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "grace"
+            }
+          ],
+          "notes": "Erulissë appears in an early draft of Aia María, translated as '[God's] Grace'. It is attested in the instrumental form erulissenen. In later drafts it was replaced by Eruanna.",
+          "sources": [
+            "https://www.eldamo.org/content/words/word-2057968519.html?neo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Benjamin",
+      "origin": "Hebrew",
+      "etymology": "binyamin (son of the right hand).",
+      "originalMeaning": "Son of the right hand; traditionally associated with the youngest son.",
+      "equivalents": [
+        {
+          "name": "Foryion",
+          "interpretation": "Son of the Right Hand",
+          "components": [
+            {
+              "form": "forya",
+              "language": "ᴹQ.",
+              "partOfSpeech": "adjective",
+              "meaning": "right [hand], dexter"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ],
+          "notes": "Neo-Quenya combination. No clear Tolkien adjective-to-patronymic name construction is known."
+        }
+      ]
+    },
+    {
+      "name": "Aria",
+      "origin": "Italian / Persian",
+      "etymology": "Associated with air, song and melody.",
+      "originalMeaning": "Air, song, melody.",
+      "equivalents": [
+        {
+          "name": "Súrië",
+          "interpretation": "She Who Is the Wind",
+          "components": [
+            {
+              "form": "súrë",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "wind, breeze"
+            },
+            {
+              "form": "-ië",
+              "language": "Q.",
+              "partOfSpeech": "nominal / feminine formation",
+              "meaning": "poetic name formation"
+            }
+          ]
+        },
+        {
+          "name": "Lindalë",
+          "interpretation": "She Who Is Music",
+          "components": [
+            {
+              "form": "lindalë",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "music, singing, song"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Simon",
+      "origin": "Hebrew",
+      "etymology": "Shim'on; associated with 'God has heard' or 'he who has heard'.",
+      "originalMeaning": "God has heard; he who has heard.",
+      "equivalents": [
+        {
+          "name": "Hlárion",
+          "interpretation": "Son of Hearing",
+          "components": [
+            {
+              "form": "hlar-",
+              "language": "Q.",
+              "partOfSpeech": "verb",
+              "meaning": "to hear"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Hláror",
+          "interpretation": "He Who Hears",
+          "components": [
+            {
+              "form": "hlar-",
+              "language": "Q.",
+              "partOfSpeech": "verb",
+              "meaning": "to hear"
+            },
+            {
+              "form": "-r(o)",
+              "language": "Q.",
+              "partOfSpeech": "agental suffix",
+              "meaning": "doer, agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Faizaan",
+      "aliases": ["Faizan"],
+      "origin": "Arabic",
+      "etymology": "Associated with abundance, beneficence, generosity and prosperity.",
+      "originalMeaning": "Abundance, beneficence, generosity, prosperity.",
+      "equivalents": [
+        {
+          "name": "Almion",
+          "interpretation": "Son of the Prosperous",
+          "components": [
+            {
+              "form": "alma",
+              "language": "ᴹQ.",
+              "partOfSpeech": "noun",
+              "meaning": "prosperity, good fortune, wealth"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Failando",
+          "interpretation": "One Who Is Generous",
+          "components": [
+            {
+              "form": "faila",
+              "language": "Q.",
+              "partOfSpeech": "adjective",
+              "meaning": "fair-minded, just, generous"
+            },
+            {
+              "form": "-ndo",
+              "language": "Q.",
+              "partOfSpeech": "agent-forming suffix",
+              "meaning": "masculine agent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Haikal",
+      "origin": "Arabic",
+      "etymology": "haykal (temple, shrine, sanctuary, sacred structure).",
+      "originalMeaning": "Temple, shrine, sanctuary, sacred structure.",
+      "equivalents": [
+        {
+          "name": "Ainassdil",
+          "interpretation": "One Devoted to the Shrine",
+          "components": [
+            {
+              "form": "ainas (stem ainass-)",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "hallow, fane; proposed sense: shrine, holy place, sanctuary"
+            },
+            {
+              "form": "-(n)dil",
+              "language": "Q.",
+              "partOfSpeech": "suffix",
+              "meaning": "friend, lover, one devoted to"
+            }
+          ]
+        },
+        {
+          "name": "Ainasson",
+          "interpretation": "Son of the Temple",
+          "components": [
+            {
+              "form": "ainas (stem ainass-)",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "hallow, fane; proposed sense: shrine, holy place, sanctuary"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "masculine / patronymic suffix",
+              "meaning": "son of, associated with"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zachariah",
+      "aliases": ["Zach"],
+      "origin": "Hebrew",
+      "etymology": "zakar (to remember) + Yah (God).",
+      "originalMeaning": "God remembers.",
+      "equivalents": [
+        {
+          "name": "Erurennion",
+          "aliases": ["Rennion"],
+          "interpretation": "God Remembers",
+          "components": [
+            {
+              "form": "Eru",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "God"
+            },
+            {
+              "form": "ren-",
+              "language": "ᴺQ.",
+              "partOfSpeech": "proposed verbal root",
+              "meaning": "to remember"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Eruenyalion",
+          "interpretation": "God Remembers",
+          "components": [
+            {
+              "form": "Eru",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "God"
+            },
+            {
+              "form": "enyal-",
+              "language": "Q.",
+              "partOfSpeech": "verb",
+              "meaning": "to recall, remember"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "masculine / patronymic name-forming suffix",
+              "meaning": "son of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ayyan",
+      "origin": "Arabic",
+      "etymology": "ayyān (time, era, moment).",
+      "originalMeaning": "Time, era, moment.",
+      "equivalents": [
+        {
+          "name": "Yénion",
+          "interpretation": "Son of an Age",
+          "components": [
+            {
+              "form": "yén",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "long Elvish year, 144 solar years; age, era"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        },
+        {
+          "name": "Lúmion",
+          "interpretation": "Son of Time",
+          "components": [
+            {
+              "form": "lúmë",
+              "language": "Q.",
+              "partOfSpeech": "noun",
+              "meaning": "time, period of time, hour"
+            },
+            {
+              "form": "-ion",
+              "language": "Q.",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Beatrice",
+      "origin": "Latin / Roman",
+      "etymology": "Viatrix (female voyager, traveller) / Beatrix (she who brings happiness, bringer of joy).",
+      "originalMeaning": "Female voyager or bringer of happiness.",
+      "equivalents": [
+        {
+          "name": "Lelyallë",
+          "interpretation": "She Who Travels",
+          "components": [
+            {
+              "form": "lelya-",
+              "language": "Q.",
+              "partOfSpeech": "verb",
+              "meaning": "to travel, proceed, go"
+            },
+            {
+              "form": "-llë",
+              "language": "Q.",
+              "partOfSpeech": "feminine agental suffix",
+              "meaning": "feminine agent"
+            }
+          ]
+        },
+        {
+          "name": "Tulalassiël",
+          "interpretation": "Pending",
+          "components": [],
+          "notes": "Component analysis and poetic interpretation still need to be supplied."
+        }
+      ]
+    }
+  ]
+}
