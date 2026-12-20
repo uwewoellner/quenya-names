@@ -957,7 +957,7 @@
       "originalMeaning": "Who is like God?",
       "equivalents": [
         {
-          "name": "ManveEru",
+          "name": "Manveru",
           "interpretation": "Who Is Like God?",
           "components": [
             {
@@ -1056,33 +1056,39 @@
         ]
       }
     },
+  {
+  "name": "David",
+  "origin": "Hebrew; Dawid, from dod [beloved, dear].",
+  "originalMeaning": "Beloved; dear one.",
+  "equivalents": [
     {
-      "name": "David",
-      "origin": "Hebrew; Dawid, from dod [beloved, dear].",
-      "originalMeaning": "Beloved; dear one.",
-      "equivalents": [
+      "name": "Meldaro",
+      "interpretation": "Beloved One",
+      "components": [
         {
-          "name": "Melda",
-          "interpretation": "Beloved One",
-          "components": [
-            {
-              "language": "Q.",
-              "form": "melda",
-              "partOfSpeech": "adj.",
-              "meaning": "dear, beloved"
-            }
-          ],
-          "notes": "Neo-Quenya use of a Tolkien-attested adjective as a personal name. The form itself means beloved/dear; it is not a Tolkien-attested personal name."
+          "language": "Q.",
+          "form": "melda",
+          "partOfSpeech": "adj.",
+          "meaning": "dear, beloved"
+        },
+        {
+          "language": "ᴺQ.",
+          "form": "-ro",
+          "partOfSpeech": "masculine name-forming suffix",
+          "meaning": "masculine name element"
         }
       ],
-      "sources": {
-        "nameOrigin": "https://www.behindthename.com/name/david",
-        "eldamo": [
-          "https://eldamo.org/content/words/word-3417752301.html",
-          "https://www.eldamo.org/intro-quenya/eldamo-intro-quenya-02.html"
-        ]
-      }
-    },
+      "notes": "Neo-Quenya personal-name formation combining melda 'beloved' with the proposed masculine name-forming element -ro."
+    }
+  ],
+  "sources": {
+    "nameOrigin": "https://www.behindthename.com/name/david",
+    "eldamo": [
+      "https://www.eldamo.org/content/words/word-3417752301.html",
+      "https://www.eldamo.org/intro-quenya/eldamo-intro-quenya-02.html"
+    ]
+  }
+},
     {
       "name": "Theodore",
       "origin": "Greek; Theodoros, from theos [god] + doron [gift].",
