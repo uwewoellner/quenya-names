@@ -1,5 +1,36 @@
+
 {
   "disclaimer": "Most of these calques are non-Tolkien-attested combinations and may utilise Neo-Quenya (ᴺQ). They are poetic and interpretive semantic calques, intended to preserve the original names' underlying meanings and associations through Quenya vocabulary and naming conventions. The titles accompanying the Quenya names are poetic interpretations, not necessarily literal translations. They aim to preserve the original meaning as closely as possible while producing aesthetically pleasing names.",
+
+  "_ADDING_NAMES": "TO ADD A NAME: Copy the object inside _NEW_NAME_TEMPLATE. Paste it as a new object at the VERY BOTTOM of the names array, immediately before the array's closing ]. Put a comma after the previous final name object. Never paste a new name inside another name's equivalents array.",
+
+  "_NEW_NAME_TEMPLATE": {
+    "name": "NEW NAME",
+    "origin": "Name origin and etymology.",
+    "originalMeaning": "Original meaning.",
+    "equivalents": [
+      {
+        "name": "QuenyaEquivalent",
+        "interpretation": "Poetic Interpretation",
+        "components": [
+          {
+            "language": "Q.",
+            "form": "word",
+            "partOfSpeech": "n.",
+            "meaning": "meaning"
+          }
+        ],
+        "notes": "Optional notes about the formation."
+      }
+    ],
+    "sources": {
+      "nameOrigin": "URL",
+      "eldamo": [
+        "URL"
+      ]
+    }
+  },
+
   "names": [
     {
       "name": "Liam",
@@ -542,367 +573,366 @@
               "meaning": "protector, guardian; Neo-Quenya formation"
             }
           ]
-        },
-        
-{
-  "name": "William",
-  "origin": "Germanic; wil [will, desire, resolve] + helm [helmet, protection].",
-  "originalMeaning": "Willful protector; strong-willed guardian.",
-  "equivalents": [
-    {
-      "name": "Indovarno",
-      "interpretation": "Willful Protector",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "indo",
-          "partOfSpeech": "n.",
-          "meaning": "will, resolve, inner thought"
-        },
-        {
-          "language": "ᴺQ.",
-          "form": "varno",
-          "partOfSpeech": "n.",
-          "meaning": "protector, guardian; Neo-Quenya formation"
         }
-      ],
-      "notes": "The same construction used for Liam."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/william"
-  }
-},
-{
-  "name": "Henry",
-  "origin": "Germanic; from Heimirich, composed of heim [home] + rih [ruler, king].",
-  "originalMeaning": "Home ruler.",
-  "equivalents": [
-    {
-      "name": "Marcáno",
-      "interpretation": "Ruler of the Home",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "mar",
-          "partOfSpeech": "n.",
-          "meaning": "home, dwelling, habitation"
-        },
-        {
-          "language": "Q.",
-          "form": "cáno",
-          "partOfSpeech": "n.",
-          "meaning": "commander, chieftain, ruler, governor"
-        }
-      ],
-      "notes": "Neo-Quenya compound. The short form mar is used as the first element."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/henry",
-    "eldamo": [
-      "https://eldamo.org/content/words/word-1556996255.html",
-      "https://www.eldamo.org/content/words/word-1755704227.html"
-    ]
-  }
-},
-{
-  "name": "Frederick",
-  "origin": "Old German; fridu [peace] + rih [ruler, king].",
-  "originalMeaning": "Peaceful ruler.",
-  "equivalents": [
-    {
-      "name": "Rainécáno",
-      "interpretation": "Peaceful Ruler",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "rainë",
-          "partOfSpeech": "n.",
-          "meaning": "peace, good will"
-        },
-        {
-          "language": "Q.",
-          "form": "cáno",
-          "partOfSpeech": "n.",
-          "meaning": "commander, chieftain, ruler, governor"
-        }
-      ],
-      "notes": "Neo-Quenya compound. rainë is Tolkien-attested for peace and good will."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/frederick",
-    "eldamo": [
-      "https://eldamo.org/content/words/word-249436201.html",
-      "https://www.eldamo.org/content/words/word-1755704227.html"
-    ]
-  }
-},
-{
-  "name": "Albert",
-  "origin": "Germanic; from Adalbert, composed of adal [noble] + beraht [bright].",
-  "originalMeaning": "Noble and bright.",
-  "equivalents": [
-    {
-      "name": "Aratacalima",
-      "interpretation": "Noble and Bright",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "arata",
-          "partOfSpeech": "adj.",
-          "meaning": "high, noble, exalted, lofty"
-        },
-        {
-          "language": "Q.",
-          "form": "calima",
-          "partOfSpeech": "adj.",
-          "meaning": "bright, luminous"
-        }
-      ],
-      "notes": "Neo-Quenya combination of two Tolkien-attested adjectives."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/albert",
-    "eldamo": [
-      "https://www.eldamo.org/content/words/word-3761191357.html",
-      "https://www.eldamo.org/content/words/word-2383721897.html"
-    ]
-  }
-},
-{
-  "name": "Robert",
-  "origin": "Germanic; from Hrodebert, composed of hruod [fame] + beraht [bright].",
-  "originalMeaning": "Bright fame.",
-  "equivalents": [
-    {
-      "name": "Alcarcalima",
-      "interpretation": "Bright Glory",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "alcar",
-          "partOfSpeech": "n.",
-          "meaning": "glory, splendour, radiance, brilliance"
-        },
-        {
-          "language": "Q.",
-          "form": "calima",
-          "partOfSpeech": "adj.",
-          "meaning": "bright, luminous"
-        }
-      ],
-      "notes": "Neo-Quenya compound. alcar represents the idea of fame through glory and renown."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/robert",
-    "eldamo": [
-      "https://eldamo.org/content/words/word-2464648865.html",
-      "https://www.eldamo.org/content/words/word-2383721897.html"
-    ]
-  }
-},
-{
-  "name": "Edmund",
-  "origin": "Old English; ead [wealth, fortune] + mund [protection].",
-  "originalMeaning": "Rich protection.",
-  "equivalents": [
-    {
-      "name": "Alyacauma",
-      "interpretation": "Wealthy Protection",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "alya",
-          "partOfSpeech": "adj.",
-          "meaning": "rich, prosperous, abundant, blessed"
-        },
-        {
-          "language": "Q.",
-          "form": "cauma",
-          "partOfSpeech": "n.",
-          "meaning": "protection, shelter, shield"
-        }
-      ],
-      "notes": "Neo-Quenya compound. This represents protection associated with prosperity or wealth."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/edmund",
-    "eldamo": [
-      "https://eldamo.org/content/word-indexes/words-q.html",
-      "https://www.eldamo.org/content/words/word-776340551.html"
-    ]
-  }
-},
-{
-  "name": "Alfred",
-  "origin": "Old English; Ælfræd, composed of ælf [elf] + ræd [counsel, advice].",
-  "originalMeaning": "Elf counsel.",
-  "equivalents": [
-    {
-      "name": "Eldasanwë",
-      "interpretation": "Counsel of the Elves",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "Elda",
-          "partOfSpeech": "n.",
-          "meaning": "Elf, one of the Star-folk"
-        },
-        {
-          "language": "Q.",
-          "form": "sanwë",
-          "partOfSpeech": "n.",
-          "meaning": "thought, an act of thinking"
-        }
-      ],
-      "notes": "Neo-Quenya compound and semantic approximation. sanwë means thought rather than counsel or advice directly."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/alfred",
-    "eldamo": [
-      "https://www.eldamo.org/content/word-indexes/words-q.html"
-    ]
-  }
-},
-{
-  "name": "Arnold",
-  "origin": "Germanic; arn [eagle] + walt [power, authority].",
-  "originalMeaning": "Eagle power.",
-  "equivalents": [
-    {
-      "name": "Sorontúrë",
-      "interpretation": "Eagle of Power",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "soron",
-          "partOfSpeech": "n.",
-          "meaning": "eagle"
-        },
-        {
-          "language": "Q.",
-          "form": "#túrë",
-          "partOfSpeech": "n.",
-          "meaning": "might, mastery"
-        }
-      ],
-      "notes": "Neo-Quenya compound. The late Quenya túrë carries the sense of might or mastery; its earlier forms also have the meaning power."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/arnold",
-    "eldamo": [
-      "https://eldamo.org/content/words/word-1250275655.html",
-      "https://eldamo.org/content/words/word-3387722417.html"
-    ]
-  }
-},
-{
-  "name": "Bernard",
-  "origin": "Old German; bern [bear] + hart [hard, firm, brave, hardy].",
-  "originalMeaning": "Brave as a bear; bear-hard.",
-  "equivalents": [
-    {
-      "name": "Morcoverya",
-      "interpretation": "Bear of Courage",
-      "components": [
-        {
-          "language": "ᴹQ.",
-          "form": "morco",
-          "partOfSpeech": "n.",
-          "meaning": "bear"
-        },
-        {
-          "language": "ᴹQ.",
-          "form": "verya",
-          "partOfSpeech": "adj.",
-          "meaning": "bold, brave"
-        }
-      ],
-      "notes": "Neo-Quenya compound using Middle Quenya vocabulary."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/bernard",
-    "eldamo": [
-      "https://www.eldamo.org/content/word-indexes/words-nq.html",
-      "https://eldamo.org/content/words/word-3038736645.html"
-    ]
-  }
-},
-{
-  "name": "Conrad",
-  "origin": "Old German; kuoni [brave] + rat [counsel, advice].",
-  "originalMeaning": "Brave counsel.",
-  "equivalents": [
-    {
-      "name": "Veryasanwë",
-      "interpretation": "Bold Counsel",
-      "components": [
-        {
-          "language": "ᴹQ.",
-          "form": "verya",
-          "partOfSpeech": "adj.",
-          "meaning": "bold, brave"
-        },
-        {
-          "language": "Q.",
-          "form": "sanwë",
-          "partOfSpeech": "n.",
-          "meaning": "thought, an act of thinking"
-        }
-      ],
-      "notes": "Neo-Quenya compound and semantic approximation. sanwë represents thought or consideration rather than counsel directly."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/conrad",
-    "eldamo": [
-      "https://eldamo.org/content/words/word-3038736645.html",
-      "https://www.eldamo.org/content/word-indexes/words-q.html"
-    ]
-  }
-},
-{
-  "name": "Ludwig",
-  "origin": "Germanic; from Hludwig, composed of hlut [famous, loud] + wig [war, battle].",
-  "originalMeaning": "Famous in battle.",
-  "equivalents": [
-    {
-      "name": "Alcarohtar",
-      "interpretation": "Glorious Warrior",
-      "components": [
-        {
-          "language": "Q.",
-          "form": "alcar",
-          "partOfSpeech": "n.",
-          "meaning": "glory, splendour, radiance, brilliance"
-        },
-        {
-          "language": "Q.",
-          "form": "ohtar",
-          "partOfSpeech": "n.",
-          "meaning": "warrior"
-        }
-      ],
-      "notes": "Neo-Quenya compound. The construction preserves the association between fame, glory and battle."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/ludwig",
-    "eldamo": [
-      "https://eldamo.org/content/words/word-2464648865.html",
-      "https://eldamo.org/content/words/word-1659068133.html"
-    ]
-  }
-}
       ]
+    },
+    {
+      "name": "William",
+      "origin": "Germanic; wil [will, desire, resolve] + helm [helmet, protection].",
+      "originalMeaning": "Willful protector; strong-willed guardian.",
+      "equivalents": [
+        {
+          "name": "Indovarno",
+          "interpretation": "Willful Protector",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "indo",
+              "partOfSpeech": "n.",
+              "meaning": "will, resolve, inner thought"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "varno",
+              "partOfSpeech": "n.",
+              "meaning": "protector, guardian; Neo-Quenya formation"
+            }
+          ],
+          "notes": "The same construction used for Liam."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/william"
+      }
+    },
+    {
+      "name": "Henry",
+      "origin": "Germanic; from Heimirich, composed of heim [home] + rih [ruler, king].",
+      "originalMeaning": "Home ruler.",
+      "equivalents": [
+        {
+          "name": "Marcáno",
+          "interpretation": "Ruler of the Home",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "mar",
+              "partOfSpeech": "n.",
+              "meaning": "home, dwelling, habitation"
+            },
+            {
+              "language": "Q.",
+              "form": "cáno",
+              "partOfSpeech": "n.",
+              "meaning": "commander, chieftain, ruler, governor"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The short form mar is used as the first element."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/henry",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-1556996255.html",
+          "https://www.eldamo.org/content/words/word-1755704227.html"
+        ]
+      }
+    },
+    {
+      "name": "Frederick",
+      "origin": "Old German; fridu [peace] + rih [ruler, king].",
+      "originalMeaning": "Peaceful ruler.",
+      "equivalents": [
+        {
+          "name": "Rainécáno",
+          "interpretation": "Peaceful Ruler",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "rainë",
+              "partOfSpeech": "n.",
+              "meaning": "peace, good will"
+            },
+            {
+              "language": "Q.",
+              "form": "cáno",
+              "partOfSpeech": "n.",
+              "meaning": "commander, chieftain, ruler, governor"
+            }
+          ],
+          "notes": "Neo-Quenya compound. rainë is Tolkien-attested for peace and good will."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/frederick",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-249436201.html",
+          "https://www.eldamo.org/content/words/word-1755704227.html"
+        ]
+      }
+    },
+    {
+      "name": "Albert",
+      "origin": "Germanic; from Adalbert, composed of adal [noble] + beraht [bright].",
+      "originalMeaning": "Noble and bright.",
+      "equivalents": [
+        {
+          "name": "Aratacalima",
+          "interpretation": "Noble and Bright",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "arata",
+              "partOfSpeech": "adj.",
+              "meaning": "high, noble, exalted, lofty"
+            },
+            {
+              "language": "Q.",
+              "form": "calima",
+              "partOfSpeech": "adj.",
+              "meaning": "bright, luminous"
+            }
+          ],
+          "notes": "Neo-Quenya combination of two Tolkien-attested adjectives."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/albert",
+        "eldamo": [
+          "https://www.eldamo.org/content/words/word-3761191357.html",
+          "https://www.eldamo.org/content/words/word-2383721897.html"
+        ]
+      }
+    },
+    {
+      "name": "Robert",
+      "origin": "Germanic; from Hrodebert, composed of hruod [fame] + beraht [bright].",
+      "originalMeaning": "Bright fame.",
+      "equivalents": [
+        {
+          "name": "Alcarcalima",
+          "interpretation": "Bright Glory",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alcar",
+              "partOfSpeech": "n.",
+              "meaning": "glory, splendour, radiance, brilliance"
+            },
+            {
+              "language": "Q.",
+              "form": "calima",
+              "partOfSpeech": "adj.",
+              "meaning": "bright, luminous"
+            }
+          ],
+          "notes": "Neo-Quenya compound. alcar represents the idea of fame through glory and renown."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/robert",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-2464648865.html",
+          "https://www.eldamo.org/content/words/word-2383721897.html"
+        ]
+      }
+    },
+    {
+      "name": "Edmund",
+      "origin": "Old English; ead [wealth, fortune] + mund [protection].",
+      "originalMeaning": "Rich protection.",
+      "equivalents": [
+        {
+          "name": "Alyacauma",
+          "interpretation": "Wealthy Protection",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alya",
+              "partOfSpeech": "adj.",
+              "meaning": "rich, prosperous, abundant, blessed"
+            },
+            {
+              "language": "Q.",
+              "form": "cauma",
+              "partOfSpeech": "n.",
+              "meaning": "protection, shelter, shield"
+            }
+          ],
+          "notes": "Neo-Quenya compound. This represents protection associated with prosperity or wealth."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/edmund",
+        "eldamo": [
+          "https://eldamo.org/content/word-indexes/words-q.html",
+          "https://www.eldamo.org/content/words/word-776340551.html"
+        ]
+      }
+    },
+    {
+      "name": "Alfred",
+      "origin": "Old English; Ælfræd, composed of ælf [elf] + ræd [counsel, advice].",
+      "originalMeaning": "Elf counsel.",
+      "equivalents": [
+        {
+          "name": "Eldasanwë",
+          "interpretation": "Counsel of the Elves",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Elda",
+              "partOfSpeech": "n.",
+              "meaning": "Elf, one of the Star-folk"
+            },
+            {
+              "language": "Q.",
+              "form": "sanwë",
+              "partOfSpeech": "n.",
+              "meaning": "thought, an act of thinking"
+            }
+          ],
+          "notes": "Neo-Quenya compound and semantic approximation. sanwë means thought rather than counsel or advice directly."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/alfred",
+        "eldamo": [
+          "https://www.eldamo.org/content/word-indexes/words-q.html"
+        ]
+      }
+    },
+    {
+      "name": "Arnold",
+      "origin": "Germanic; arn [eagle] + walt [power, authority].",
+      "originalMeaning": "Eagle power.",
+      "equivalents": [
+        {
+          "name": "Sorontúrë",
+          "interpretation": "Eagle of Power",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "soron",
+              "partOfSpeech": "n.",
+              "meaning": "eagle"
+            },
+            {
+              "language": "Q.",
+              "form": "#túrë",
+              "partOfSpeech": "n.",
+              "meaning": "might, mastery"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The late Quenya túrë carries the sense of might or mastery; its earlier forms also have the meaning power."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/arnold",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-1250275655.html",
+          "https://eldamo.org/content/words/word-3387722417.html"
+        ]
+      }
+    },
+    {
+      "name": "Bernard",
+      "origin": "Old German; bern [bear] + hart [hard, firm, brave, hardy].",
+      "originalMeaning": "Brave as a bear; bear-hard.",
+      "equivalents": [
+        {
+          "name": "Morcoverya",
+          "interpretation": "Bear of Courage",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "morco",
+              "partOfSpeech": "n.",
+              "meaning": "bear"
+            },
+            {
+              "language": "ᴹQ.",
+              "form": "verya",
+              "partOfSpeech": "adj.",
+              "meaning": "bold, brave"
+            }
+          ],
+          "notes": "Neo-Quenya compound using Middle Quenya vocabulary."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/bernard",
+        "eldamo": [
+          "https://www.eldamo.org/content/word-indexes/words-nq.html",
+          "https://eldamo.org/content/words/word-3038736645.html"
+        ]
+      }
+    },
+    {
+      "name": "Conrad",
+      "origin": "Old German; kuoni [brave] + rat [counsel, advice].",
+      "originalMeaning": "Brave counsel.",
+      "equivalents": [
+        {
+          "name": "Veryasanwë",
+          "interpretation": "Bold Counsel",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "verya",
+              "partOfSpeech": "adj.",
+              "meaning": "bold, brave"
+            },
+            {
+              "language": "Q.",
+              "form": "sanwë",
+              "partOfSpeech": "n.",
+              "meaning": "thought, an act of thinking"
+            }
+          ],
+          "notes": "Neo-Quenya compound and semantic approximation. sanwë represents thought or consideration rather than counsel directly."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/conrad",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-3038736645.html",
+          "https://www.eldamo.org/content/word-indexes/words-q.html"
+        ]
+      }
+    },
+    {
+      "name": "Ludwig",
+      "origin": "Germanic; from Hludwig, composed of hlut [famous, loud] + wig [war, battle].",
+      "originalMeaning": "Famous in battle.",
+      "equivalents": [
+        {
+          "name": "Alcarohtar",
+          "interpretation": "Glorious Warrior",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "alcar",
+              "partOfSpeech": "n.",
+              "meaning": "glory, splendour, radiance, brilliance"
+            },
+            {
+              "language": "Q.",
+              "form": "ohtar",
+              "partOfSpeech": "n.",
+              "meaning": "warrior"
+            }
+          ],
+          "notes": "Neo-Quenya compound. The construction preserves the association between fame, glory and battle."
+        }
+      ],
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/ludwig",
+        "eldamo": [
+          "https://eldamo.org/content/words/word-2464648865.html",
+          "https://eldamo.org/content/words/word-1659068133.html"
+        ]
+      }
     }
   ]
 }
