@@ -26,8 +26,19 @@ if (result) {
         <p><strong>Original meaning:</strong> ${result.originalMeaning}</p>
         <h3>Quenya equivalents</h3>
         ${result.equivalents.map(equivalent => `
-            <h4>${equivalent.name}</h4>
-            <p><em>${equivalent.interpretation}</em></p>
+          <h4>${equivalent.name}</h4>
+<p><em>${equivalent.interpretation}</em></p>
+
+<ul>
+    ${equivalent.components.map(component => `
+        <li>
+            <strong>${component.language} ${component.form}</strong>
+            [${component.partOfSpeech}; ${component.meaning}]
+        </li>
+    `).join("")}
+</ul>
+
+${equivalent.notes ? `<p><strong>Note:</strong> ${equivalent.notes}</p>` : ""}
         `).join("")}
     `;
 } else {
