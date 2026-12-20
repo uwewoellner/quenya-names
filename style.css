@@ -1,0 +1,40 @@
+
+body {
+    background-color: #f4f0e7;
+    color: #302c25;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 0;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 42px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+p {
+    color: #777064;
+    font-size: 16px;
+}
+
+input {
+    padding: 12px;
+    width: 220px;
+    border: 1px solid #b9ad99;
+    background: #fffdf8;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 18px;
+    background-color: #514638;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #75634c;
+}
