@@ -75,3 +75,36 @@ button:hover {
     border-top: 1px solid #d5c9b5;
     padding-top: 25px;
 }
+
+.search-container {
+    position: relative;
+    display: inline-block;
+    width: 220px;
+}
+
+.search-container input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #fffdf8;
+    border: 1px solid #d6cdbd;
+    border-top: none;
+    z-index: 10;
+    text-align: left;
+}
+
+.suggestion {
+    padding: 10px;
+    cursor: pointer;
+    color: #302c25;
+}
+
+.suggestion:hover {
+    background-color: #eee8dc;
+}
