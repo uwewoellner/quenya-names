@@ -12,7 +12,7 @@ async function loadNames() {
     return namesData;
 }
 
-// AUTOCOMPLETE
+// AUTOCOMPLET
 document.getElementById("nameInput").addEventListener("input", async function () {
     const input = this.value.trim().toLowerCase();
     const suggestionsDiv = document.getElementById("suggestions");
