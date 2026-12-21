@@ -1228,7 +1228,7 @@
       "originalMeaning": "Lucky; fortunate; successful.",
       "equivalents": [
         {
-          "name": "Alassëa",
+          "name": "Alassëo",
           "interpretation": "Joyful; Fortunate in Spirit",
           "components": [
             {
@@ -1236,6 +1236,12 @@
               "form": "!alassëa",
               "partOfSpeech": "adj.",
               "meaning": "joyful, happy, merry"
+            },
+            {
+              "language": "Q.",
+              "form": "-o",
+              "partOfSpeech": "name-element suffix",
+              "meaning": "masculine name"
             }
           ],
           "notes": "Neo-Quenya semantic adaptation. alassëa means joyful or happy, not luck itself; the equivalent preserves the favourable, fortunate association rather than the exact Latin sense.",
@@ -1262,7 +1268,7 @@
       "originalMeaning": "Traditionally associated with Mars and warfare; the derivation is probable rather than certain.",
       "equivalents": [
         {
-          "name": "Ohtar",
+          "name": "Ohtarion",
           "interpretation": "Warrior",
           "components": [
             {
@@ -1270,9 +1276,15 @@
               "form": "ohtar",
               "partOfSpeech": "n.",
               "meaning": "warrior"
+            },
+            {
+              "language": "Q.",
+              "form": "-ion",
+              "partOfSpeech": "patronymic suffix",
+              "meaning": "son of"
             }
           ],
-          "notes": "Associative Neo-Quenya equivalent, not a direct etymological calque. The origin of Marcus is uncertain, though it is probably connected with Mars; Ohtar preserves the martial association without claiming that the name literally means 'warrior'."
+          "notes": "Associative Neo-Quenya equivalent, not a direct etymological calque. The origin of Marcus is uncertain, though it is probably connected with Mars; Ohtarion preserves the martial association without claiming that the name literally means 'warrior's son'."
         }
       ],
       "sources": {
