@@ -24,7 +24,8 @@
             }
           ]
         }
-      ]
+      ],
+      "eq.0.name": "Indovarno"
     },
     {
       "name": "Fiona",
@@ -47,12 +48,13 @@
             {
               "language": "Q.",
               "form": "-iel",
-              "partOfSpeech": "feminine name-forming element",
+              "partOfSpeech": "suf.",
               "meaning": "daughter of"
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Jack",
@@ -103,12 +105,13 @@
             {
               "language": "Q.",
               "form": "-iel",
-              "partOfSpeech": "feminine name-forming element",
+              "partOfSpeech": "suf.",
               "meaning": "daughter of"
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Khairin",
@@ -128,12 +131,13 @@
             {
               "language": "Q.",
               "form": "-llë",
-              "partOfSpeech": "feminine agental suffix",
+              "partOfSpeech": "suf.",
               "meaning": "feminine agent"
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Jan",
@@ -180,7 +184,7 @@
       ]
     },
     {
-      "name": "Benjamin",
+      "name": "Benjamin / Benyamin",
       "origin": "Hebrew; binyamin [son of the right hand].",
       "originalMeaning": "Son of the right hand; traditionally associated with the youngest son.",
       "equivalents": [
@@ -197,13 +201,15 @@
             {
               "language": "Q.",
               "form": "-ion",
-              "partOfSpeech": "patronymic suffix",
-              "meaning": "son of"
+              "partOfSpeech": "suf.",
+              "meaning": "son of, patronymic"
             }
           ],
           "notes": "There are no clear Tolkien adjective-to-patronymic name constructions; treat this as a Neo-Quenya combination."
         }
-      ]
+      ],
+      "eq.0.components.1.meaning": "son of, patronymic",
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Aria",
@@ -223,7 +229,7 @@
             {
               "language": "Q.",
               "form": "-ië",
-              "partOfSpeech": "suffix",
+              "partOfSpeech": "suf.",
               "meaning": "abstract noun, adverb"
             }
           ]
@@ -240,7 +246,8 @@
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Simon",
@@ -260,8 +267,8 @@
             {
               "language": "Q.",
               "form": "-ion",
-              "partOfSpeech": "patronymic suffix",
-              "meaning": "son of"
+              "partOfSpeech": "suf.",
+              "meaning": "son of, patronymic"
             }
           ]
         },
@@ -283,7 +290,9 @@
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.1.meaning": "son of, patronymic",
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Faizaan",
@@ -306,8 +315,8 @@
             {
               "language": "Q.",
               "form": "-ion",
-              "partOfSpeech": "patronymic suffix",
-              "meaning": "son of"
+              "partOfSpeech": "suf.",
+              "meaning": "son of, patronymic"
             }
           ]
         },
@@ -329,7 +338,9 @@
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.1.meaning": "son of, patronymic",
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Haikal",
@@ -349,7 +360,7 @@
             {
               "language": "Q.",
               "form": "-(n)dil",
-              "partOfSpeech": "suffix",
+              "partOfSpeech": "suf.",
               "meaning": "friend, lover, one devoted to"
             }
           ]
@@ -372,7 +383,8 @@
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Zachariah",
@@ -398,13 +410,13 @@
             {
               "language": "ᴺQ.",
               "form": "ren-",
-              "partOfSpeech": "proposed verbal root",
+              "partOfSpeech": "v.",
               "meaning": "to remember"
             },
             {
               "language": "Q.",
               "form": "-ion",
-              "partOfSpeech": "patronymic suffix",
+              "partOfSpeech": "suf.",
               "meaning": "son of"
             }
           ]
@@ -433,7 +445,9 @@
             }
           ]
         }
-      ]
+      ],
+      "eq.0.components.2.partOfSpeech": "suf.",
+      "eq.0.components.1.partOfSpeech": "v."
     },
     {
       "name": "Ayyan",
@@ -471,12 +485,14 @@
             {
               "language": "Q.",
               "form": "-ion",
-              "partOfSpeech": "patronymic suffix",
-              "meaning": "son of"
+              "partOfSpeech": "suf.",
+              "meaning": "son of, patronymic"
             }
           ]
         }
-      ]
+      ],
+      "eq.1.components.1.meaning": "son of, patronymic",
+      "eq.1.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Beatrice",
@@ -520,13 +536,14 @@
             {
               "language": "Q.",
               "form": "-llë",
-              "partOfSpeech": "feminine agental suffix",
+              "partOfSpeech": "suf.",
               "meaning": "feminine agent"
             }
           ],
           "notes": "Tulalassellë is a speculative formation. A feminine agental suffix normally derives an agent from a verbal base. Treat this as a Neo-Quenya compound."
         }
-      ]
+      ],
+      "eq.1.components.2.partOfSpeech": "suf."
     },
     {
       "name": "Alexander",
@@ -621,7 +638,7 @@
       "originalMeaning": "Peaceful ruler.",
       "equivalents": [
         {
-          "name": "Rainécáno",
+          "name": "Rainétar",
           "interpretation": "Peaceful Ruler",
           "components": [
             {
@@ -632,9 +649,9 @@
             },
             {
               "language": "Q.",
-              "form": "cáno",
-              "partOfSpeech": "n.",
-              "meaning": "commander, chieftain, ruler, governor"
+              "form": "-tar",
+              "partOfSpeech": "suf.",
+              "meaning": "lord, king, ruler"
             }
           ],
           "notes": "Neo-Quenya compound. rainë is Tolkien-attested for peace and good will."
@@ -646,7 +663,11 @@
           "https://eldamo.org/content/words/word-249436201.html",
           "https://www.eldamo.org/content/words/word-1755704227.html"
         ]
-      }
+      },
+      "eq.0.components.1.form": "-tar",
+      "eq.0.components.1.partOfSpeech": "suf.",
+      "eq.0.components.1.meaning": "lord, king, ruler",
+      "eq.0.name": "Rainétar"
     },
     {
       "name": "Albert",
@@ -654,8 +675,8 @@
       "originalMeaning": "Noble and bright.",
       "equivalents": [
         {
-          "name": "Aratacalima",
-          "interpretation": "Noble Brightness",
+          "name": "Aratacalimo",
+          "interpretation": "One Of Noble Brightness",
           "components": [
             {
               "language": "Q.",
@@ -668,9 +689,16 @@
               "form": "calima",
               "partOfSpeech": "adj.",
               "meaning": "bright, luminous"
+            },
+            {
+              "language": "Q.",
+              "form": "-m0",
+              "partOfSpeech": "suf.",
+              "meaning": "agental suffix"
             }
           ],
-          "notes": "Neo-Quenya combination of two Tolkien-attested adjectives."
+          "notes": "Neo-Quenya combination of two Tolkien-attested adjectives.",
+          "sources": []
         }
       ],
       "sources": {
@@ -679,7 +707,12 @@
           "https://www.eldamo.org/content/words/word-3761191357.html",
           "https://www.eldamo.org/content/words/word-2383721897.html"
         ]
-      }
+      },
+      "eq.0.components.2.form": "-m0",
+      "eq.0.components.2.partOfSpeech": "suf.",
+      "eq.0.components.2.meaning": "agental suffix",
+      "eq.0.name": "Aratacalimo",
+      "eq.0.interpretation": "One Of Noble Brightness"
     },
     {
       "name": "Robert",
@@ -687,7 +720,7 @@
       "originalMeaning": "Bright fame.",
       "equivalents": [
         {
-          "name": "Alcarcalima",
+          "name": "Alcarcalando",
           "interpretation": "Bright Glory",
           "components": [
             {
@@ -698,9 +731,15 @@
             },
             {
               "language": "Q.",
-              "form": "calima",
-              "partOfSpeech": "adj.",
-              "meaning": "bright, luminous"
+              "form": "cala",
+              "partOfSpeech": "n.",
+              "meaning": "light"
+            },
+            {
+              "language": "Q.",
+              "form": "-ndo",
+              "partOfSpeech": "suf.",
+              "meaning": "(masculine) agent"
             }
           ],
           "notes": "Neo-Quenya compound. alcar represents the idea of fame through glory and renown."
@@ -712,7 +751,14 @@
           "https://eldamo.org/content/words/word-2464648865.html",
           "https://www.eldamo.org/content/words/word-2383721897.html"
         ]
-      }
+      },
+      "eq.0.components.2.form": "-ndo",
+      "eq.0.components.2.meaning": "(masculine) agent",
+      "eq.0.components.2.partOfSpeech": "suf.",
+      "eq.0.name": "Alcarcalando",
+      "eq.0.components.1.form": "cala",
+      "eq.0.components.1.meaning": "light",
+      "eq.0.components.1.partOfSpeech": "n."
     },
     {
       "name": "Edmund",
@@ -753,7 +799,7 @@
       "originalMeaning": "Elf counsel.",
       "equivalents": [
         {
-          "name": "Eldasanwë",
+          "name": "Eldaóro",
           "interpretation": "Counsel of the Elves",
           "components": [
             {
@@ -764,12 +810,12 @@
             },
             {
               "language": "Q.",
-              "form": "sanwë",
-              "partOfSpeech": "n.",
-              "meaning": "thought, an act of thinking"
+              "form": "√GOR",
+              "partOfSpeech": "root.",
+              "meaning": "deep, profound; warn, counsel; urge, impel, move"
             }
           ],
-          "notes": "Neo-Quenya compound and semantic approximation. sanwë means thought rather than counsel or advice directly."
+          "notes": "The initial g- from √GOR disappears (yielding ora- \"to counsel\") or becomes -h- medially after a vowel. Compounding Elda + óro (personal agent noun \"counselor\") gives Eldóro, while Elda + -hor mirrors the tight two-syllable punch of Ælf-rǣd."
         }
       ],
       "sources": {
@@ -777,7 +823,12 @@
         "eldamo": [
           "https://www.eldamo.org/content/word-indexes/words-q.html"
         ]
-      }
+      },
+      "eq.0.components.1.form": "√GOR",
+      "eq.0.components.1.partOfSpeech": "root.",
+      "eq.0.components.1.meaning": "deep, profound; warn, counsel; urge, impel, move",
+      "eq.0.notes": "The initial g- from √GOR disappears (yielding ora- \"to counsel\") or becomes -h- medially after a vowel. Compounding Elda + óro (personal agent noun \"counselor\") gives Eldóro, while Elda + -hor mirrors the tight two-syllable punch of Ælf-rǣd.",
+      "eq.0.name": "Eldaóro"
     },
     {
       "name": "Arnold",
@@ -935,8 +986,8 @@
             {
               "language": "Q.",
               "form": "-nya",
-              "partOfSpeech": "possessive suffix",
-              "meaning": "my"
+              "partOfSpeech": "suf.",
+              "meaning": "my, possesive suffix"
             }
           ],
           "notes": "Neo-Quenya compound. The possessive element -nya is attached to námo; the complete construction is an interpretive name-calque, not an attested Tolkien name."
@@ -949,7 +1000,9 @@
           "https://eldamo.org/content/words/word-2265271197.html",
           "https://eldamo.org/content/words/word-3323631173.html"
         ]
-      }
+      },
+      "eq.0.components.2.meaning": "my, possesive suffix",
+      "eq.0.components.2.partOfSpeech": "suf."
     },
     {
       "name": "Michael",
@@ -969,7 +1022,7 @@
             {
               "language": "Q.",
               "form": "ve",
-              "partOfSpeech": "preposition",
+              "partOfSpeech": "prep.",
               "meaning": "as, like"
             },
             {
@@ -988,7 +1041,8 @@
           "https://eldamo.org/content/words/word-3323631173.html",
           "https://www.eldamo.org/content/word-indexes/words-q.html"
         ]
-      }
+      },
+      "eq.0.components.1.partOfSpeech": "prep."
     },
     {
       "name": "Gabriel",
@@ -1056,39 +1110,40 @@
         ]
       }
     },
-  {
-  "name": "David",
-  "origin": "Hebrew; Dawid, from dod [beloved, dear].",
-  "originalMeaning": "Beloved; dear one.",
-  "equivalents": [
     {
-      "name": "Meldaro",
-      "interpretation": "Beloved One",
-      "components": [
+      "name": "David",
+      "origin": "Hebrew; Dawid, from dod [beloved, dear].",
+      "originalMeaning": "Beloved; dear one.",
+      "equivalents": [
         {
-          "language": "Q.",
-          "form": "melda",
-          "partOfSpeech": "adj.",
-          "meaning": "dear, beloved"
-        },
-        {
-          "language": "ᴺQ.",
-          "form": "-ro",
-          "partOfSpeech": "masculine name-forming suffix",
-          "meaning": "masculine name element"
+          "name": "Meldaro",
+          "interpretation": "Beloved One",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "melda",
+              "partOfSpeech": "adj.",
+              "meaning": "dear, beloved"
+            },
+            {
+              "language": "ᴺQ.",
+              "form": "-ro",
+              "partOfSpeech": "suf.",
+              "meaning": "masculine name element"
+            }
+          ],
+          "notes": "Neo-Quenya personal-name formation combining melda 'beloved' with the proposed masculine name-forming element -ro."
         }
       ],
-      "notes": "Neo-Quenya personal-name formation combining melda 'beloved' with the proposed masculine name-forming element -ro."
-    }
-  ],
-  "sources": {
-    "nameOrigin": "https://www.behindthename.com/name/david",
-    "eldamo": [
-      "https://www.eldamo.org/content/words/word-3417752301.html",
-      "https://www.eldamo.org/intro-quenya/eldamo-intro-quenya-02.html"
-    ]
-  }
-},
+      "sources": {
+        "nameOrigin": "https://www.behindthename.com/name/david",
+        "eldamo": [
+          "https://www.eldamo.org/content/words/word-3417752301.html",
+          "https://www.eldamo.org/intro-quenya/eldamo-intro-quenya-02.html"
+        ]
+      },
+      "eq.0.components.1.partOfSpeech": "suf."
+    },
     {
       "name": "Theodore",
       "origin": "Greek; Theodoros, from theos [god] + doron [gift].",
@@ -1161,7 +1216,7 @@
       "originalMeaning": "Friend of horses; lover of horses.",
       "equivalents": [
         {
-          "name": "Roccomeldo",
+          "name": "Roccondil",
           "interpretation": "Friend of Horses",
           "components": [
             {
@@ -1172,12 +1227,12 @@
             },
             {
               "language": "Q.",
-              "form": "#meldo",
-              "partOfSpeech": "n.",
-              "meaning": "friend, lover"
+              "form": "-(n)dil",
+              "partOfSpeech": "suf.",
+              "meaning": "friend, -lover; devotion, disinterested love"
             }
           ],
-          "notes": "Neo-Quenya compound using Tolkien-attested vocabulary. The form #meldo is cited as a noun meaning friend or lover."
+          "notes": ""
         }
       ],
       "sources": {
@@ -1186,7 +1241,12 @@
           "https://www.eldamo.org/content/words/word-2952848001.html",
           "https://eldamo.org/content/words/word-3970214129.html"
         ]
-      }
+      },
+      "eq.0.components.1.partOfSpeech": "suf.",
+      "eq.0.components.1.form": "-(n)dil",
+      "eq.0.components.1.meaning": "friend, -lover; devotion, disinterested love",
+      "eq.0.name": "Roccondil",
+      "eq.0.notes": ""
     },
     {
       "name": "Victor",
@@ -1240,7 +1300,7 @@
             {
               "language": "Q.",
               "form": "-o",
-              "partOfSpeech": "name-element suffix",
+              "partOfSpeech": "suf.",
               "meaning": "masculine name"
             }
           ],
@@ -1260,7 +1320,8 @@
           "https://www.eldamo.org/content/word-indexes/words-q.html",
           "https://www.eldamo.org/content/category-indexes/categories-nq.html"
         ]
-      }
+      },
+      "eq.0.components.1.partOfSpeech": "suf."
     },
     {
       "name": "Marcus",
@@ -1280,8 +1341,8 @@
             {
               "language": "Q.",
               "form": "-ion",
-              "partOfSpeech": "patronymic suffix",
-              "meaning": "son of"
+              "partOfSpeech": "suf.",
+              "meaning": "son of, masculine patronymic"
             }
           ],
           "notes": "Associative Neo-Quenya equivalent, not a direct etymological calque. The origin of Marcus is uncertain, though it is probably connected with Mars; Ohtarion preserves the martial association without claiming that the name literally means 'warrior's son'."
@@ -1292,7 +1353,9 @@
         "eldamo": [
           "https://eldamo.org/content/words/word-1659068133.html"
         ]
-      }
+      },
+      "eq.0.components.1.partOfSpeech": "suf.",
+      "eq.0.components.1.meaning": "son of, masculine patronymic"
     },
     {
       "name": "Olaf",
@@ -1326,6 +1389,178 @@
           "https://eldamo.org/content/words/word-2449672867.html"
         ]
       }
+    },
+    {
+      "name": "Tekla",
+      "aliases": [],
+      "origin": "Ancient Greek; Thékla (Θέκλα), a contracted form of Theókleia (Θεόκλεια), from theós [god] + kléos [glory, fame]",
+      "originalMeaning": "Glory of God, Fame of God",
+      "equivalents": [
+        {
+          "name": "Erualcariel",
+          "interpretation": "She Who Is God's Glory",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "Eru",
+              "partOfSpeech": "n.",
+              "meaning": "The One, God"
+            },
+            {
+              "language": "Q.",
+              "form": "alcar",
+              "partOfSpeech": "n.",
+              "meaning": "glory, splendour, radiance, brilliance"
+            },
+            {
+              "language": "Q.",
+              "form": "-iel",
+              "partOfSpeech": "suf.",
+              "meaning": "daughter of"
+            }
+          ],
+          "sources": []
+        }
+      ],
+      "sources": [],
+      "eq.0.components.0.form": "Eru",
+      "eq.0.components.0.partOfSpeech": "n.",
+      "eq.0.components.0.meaning": "The One, God",
+      "eq.0.components.1.meaning": "glory, splendour, radiance, brilliance",
+      "eq.0.components.1.form": "alcar",
+      "eq.0.name": "Erualcariel",
+      "eq.0.components.1.partOfSpeech": "n.",
+      "eq.0.components.2.form": "-iel",
+      "eq.0.components.2.partOfSpeech": "suf.",
+      "eq.0.components.2.meaning": "daughter of",
+      "eq.0.interpretation": "She Who Is God's Glory"
+    },
+    {
+      "name": "Pheline",
+      "aliases": [],
+      "origin": "Latin; Fēlīnus, from fēlēs [cat] + -īnus [pertaining to, like]. (via Dutch/French spelling variant Feline)\nAncient Greek; Philínē, from phílos [friend, beloved, dear] + -ínē [feminine suffix]. (spelling variant of Philine)",
+      "originalMeaning": "",
+      "equivalents": [
+        {
+          "name": "Meldë",
+          "interpretation": "She Who Is a Friend",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "#meldë",
+              "partOfSpeech": "n.",
+              "meaning": "*friend (feminine)"
+            }
+          ]
+        },
+        {
+          "name": "Miuyandil",
+          "interpretation": "Cat-friend / Cat-lover",
+          "components": [
+            {
+              "language": "ᴹQ.",
+              "form": "miue (miuy-)",
+              "partOfSpeech": "n.",
+              "meaning": "cat"
+            },
+            {
+              "language": "Q.",
+              "form": "-(n)dil",
+              "partOfSpeech": "suf.",
+              "meaning": "friend, -lover; devotion, disinterested love"
+            }
+          ]
+        }
+      ],
+      "sources": [],
+      "eq.0.components.0.form": "#meldë",
+      "eq.0.components.0.partOfSpeech": "n.",
+      "eq.0.components.0.meaning": "*friend (feminine)",
+      "eq.0.components.1.partOfSpeech": "suf.",
+      "eq.0.components.1.form": "-ië",
+      "eq.0.components.1.meaning": "abstract noun, adverb",
+      "eq.0.name": "Meldë",
+      "eq.0.interpretation": "She Who Is a Friend",
+      "eq.1.name": "Miuyandil",
+      "eq.1.interpretation": "Cat-friend / Cat-lover",
+      "eq.1.components.0.language": "ᴹQ.",
+      "eq.1.components.0.form": "miue (miuy-)",
+      "eq.1.components.0.meaning": "cat",
+      "eq.1.components.0.partOfSpeech": "n.",
+      "eq.1.components.1.form": "-(n)dil",
+      "eq.1.components.1.partOfSpeech": "suf.",
+      "eq.1.components.1.meaning": "friend, -lover; devotion, disinterested love"
+    },
+    {
+      "name": "Levi",
+      "aliases": [],
+      "origin": "Hebrew; Lēwî (לֵוִי), from the root l-w-h (לוה) [to join, attach, accompany] or lāwâ [joined, united].",
+      "originalMeaning": "Joined, attached, united, joined in harmony",
+      "equivalents": [
+        {
+          "name": "Yanwon",
+          "interpretation": "He Who Joins",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "yanwë",
+              "partOfSpeech": "n.",
+              "meaning": "joining"
+            },
+            {
+              "language": "Q.",
+              "form": "-on¹",
+              "partOfSpeech": "suf.",
+              "meaning": "masculine suffix"
+            }
+          ]
+        }
+      ],
+      "sources": [],
+      "eq.0.name": "Yanwon",
+      "eq.0.interpretation": "He Who Joins",
+      "eq.0.components.0.form": "yanwë",
+      "eq.0.components.0.partOfSpeech": "n.",
+      "eq.0.components.0.meaning": "joining",
+      "eq.0.components.1.partOfSpeech": "suf.",
+      "eq.0.components.1.form": "-on¹",
+      "eq.0.components.1.meaning": "masculine suffix"
+    },
+    {
+      "name": "Kai",
+      "aliases": [],
+      "origin": "West Frisian / German: Kai (or Kaimbe), from Proto-Germanic *kampijô [warrior, fighter] (via Latin campus [field, battlefield]).\nNote: There are many other derivations of the name Kai; this is the Germanic one.",
+      "originalMeaning": "Warrior, Fighter",
+      "equivalents": [
+        {
+          "name": "Mehtarwë",
+          "interpretation": "The Warrior Of Old",
+          "components": [
+            {
+              "language": "Q.",
+              "form": "#mehtar",
+              "partOfSpeech": "n.",
+              "meaning": "warrior"
+            },
+            {
+              "language": "Q.",
+              "form": "-wë",
+              "partOfSpeech": "suf.",
+              "meaning": "ancient name suffix (usually masculine)"
+            }
+          ],
+          "sources": []
+        }
+      ],
+      "sources": [],
+      "eq.0.components.0.form": "#mehtar",
+      "eq.0.components.0.partOfSpeech": "n.",
+      "eq.0.components.0.meaning": "warrior",
+      "eq.0.name": "Mehtarwë",
+      "eq.0.components.1.form": "-wë",
+      "eq.0.components.1.partOfSpeech": "suf.",
+      "eq.0.components.1.meaning": "ancient name suffix (usually masculine)",
+      "eq.0.interpretation": "The Warrior Of Old"
     }
   ]
 }
