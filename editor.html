@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Essehíro Database Editor</title>
+<style>
+:root{--paper:#f4f0e7;--ink:#302c25;--muted:#777064;--line:#d8d0c2;--panel:#fffdf8;--accent:#514638;--accent2:#75634c;--danger:#9b3931;--green:#46654b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,serif}
+header{padding:28px 32px 22px;border-bottom:1px solid var(--line);background:#eee8dc}
+header h1{font-size:30px;font-weight:normal;letter-spacing:1.5px;margin:0 0 6px}
+header p{margin:0;color:var(--muted)}
+main{max-width:1450px;margin:0 auto;padding:24px;display:grid;grid-template-columns:310px minmax(0,1fr);gap:22px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.sidebar{align-self:start;position:sticky;top:16px;max-height:calc(100vh - 32px);display:flex;flex-direction:column;gap:12px}
+h2{font-size:21px;font-weight:normal;margin:0 0 14px}
+h3{font-size:18px;font-weight:normal;margin:0 0 12px}
+label{display:block;font-size:13px;color:var(--muted);margin:0 0 5px}
+input,textarea,select{width:100%;font:15px Georgia,serif;color:var(--ink);background:#fffefa;border:1px solid var(--line);border-radius:6px;padding:10px}
+textarea{min-height:75px;resize:vertical;line-height:1.45}
+input:focus,textarea:focus,select:focus{outline:2px solid #b9a98e;outline-offset:1px}
+button{font:14px Georgia,serif;border:0;border-radius:6px;padding:10px 13px;background:var(--accent);color:white;cursor:pointer}
+button:hover{background:var(--accent2)}
+button.secondary{background:#e8e1d5;color:var(--ink);border:1px solid var(--line)}
+button.danger{background:#f2e2df;color:var(--danger);border:1px solid #dfbdb7}
+button:disabled{opacity:.45;cursor:not-allowed}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.file-actions{display:grid;gap:8px}
+#nameList{overflow:auto;min-height:120px;max-height:calc(100vh - 300px);border-top:1px solid var(--line)}
+.name-item{padding:9px 10px;border-bottom:1px solid #eee8dd;cursor:pointer;font-size:15px}
+.name-item:hover{background:#f5f0e7}
+.name-item.active{background:#e9e1d4;border-left:3px solid var(--accent);padding-left:7px}
+.small{font-size:12px;color:var(--muted);line-height:1.4}
+.status{font-size:13px;min-height:18px;color:var(--green)}
+.editor{display:flex;flex-direction:column;gap:16px;min-width:0}
+.section{border:1px solid var(--line);border-radius:8px;padding:16px;background:#fffefa}
+.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{margin-bottom:12px}
+.field:last-child{margin-bottom:0}
+.item-card{border:1px solid var(--line);border-radius:7px;padding:13px;margin:12px 0;background:#fffdf8}
+.item-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.item-head strong{font-weight:normal;font-size:16px}
+.component-list{display:flex;flex-direction:column;gap:10px}
+.component{padding:12px;border:1px dashed #cfc5b5;border-radius:7px}
+.pill{display:inline-block;font-size:11px;color:var(--muted);background:#eee8dc;border-radius:20px;padding:3px 8px}
+.empty{color:var(--muted);font-style:italic;padding:12px 0}
+#disclaimer{min-height:65px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.warning{background:#f5eee0;border:1px solid #e1d2b7;border-radius:7px;padding:11px 13px;font-size:13px;line-height:1.45}
+@media(max-width:850px){main{grid-template-columns:1fr;padding:14px}.sidebar{position:static;max-height:none}#nameList{max-height:260px}.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Essehíro</h1>
+  <p>Database editor · Manage your complete Quenya name catalogue</p>
+</header>
+<main>
+  <aside class="panel sidebar">
+    <h2>Database</h2>
+    <div class="file-actions">
+      <label for="fileInput">Open an existing names.json</label>
+      <input id="fileInput" type="file" accept=".json,application/json">
+      <button id="newDatabase" class="secondary" type="button">Start an empty database</button>
+    </div>
+    <div class="warning">Your file is edited in this browser only. Nothing is uploaded automatically. Export a new JSON file when you're finished.</div>
+    <div class="topbar"><strong id="count">0 names</strong><span class="pill" id="fileLabel">No file loaded</span></div>
+    <input id="filter" type="search" placeholder="Search names…">
+    <div id="nameList"><div class="empty">Load your names.json to begin.</div></div>
+    <div class="actions">
+      <button id="addName" type="button" disabled>+ Add name</button>
+      <button id="export" type="button" disabled>Export JSON</button>
+    </div>
+    <div class="status" id="status" role="status"></div>
+  </aside>
+
+  <section class="editor">
+    <div class="topbar">
+      <div><h2 id="editorTitle">No name selected</h2><div class="small">Choose a name from the list, or add a new one.</div></div>
+      <div class="actions"><button id="deleteName" class="danger" type="button" disabled>Delete name</button></div>
+    </div>
+    <div class="section">
+      <h3>Database disclaimer</h3>
+      <div class="field"><label for="disclaimer">Disclaimer text</label><textarea id="disclaimer" disabled></textarea></div>
+    </div>
+    <div id="recordEditor" class="section">
+      <div class="empty">Your selected name's details will appear here.</div>
+    </div>
+  </section>
+</main>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  let database = null;
+  let selectedIndex = -1;
+  let filename = "names.json";
+  let dirty = false;
+
+  const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+  const val = value => value == null ? "" : String(value);
+  const setStatus = message => { $("status").textContent = message; };
+  const markDirty = () => { dirty = true; setStatus("Unsaved changes"); };
+  const field = (label, value, key, multiline=false) => `
+    <div class="field"><label>${esc(label)}</label>
+    ${multiline
+      ? `<textarea data-key="${esc(key)}">${esc(val(value))}</textarea>`
+      : `<input data-key="${esc(key)}" value="${esc(val(value))}">`}
+    </div>`;
+  const sectionTitle = (title, buttonText, action, index) => `
+    <div class="section-head"><h3>${title}</h3><button class="secondary" type="button" data-action="${action}" ${index == null ? "" : `data-index="${index}"`}>${buttonText}</button></div>`;
+  const arr = value => Array.isArray(value) ? value : [];
+  const ensureArray = (obj, key) => { if (!Array.isArray(obj[key])) obj[key] = []; return obj[key]; };
+
+  function updateCount(){
+    $("count").textContent = `${database ? database.names.length : 0} names`;
+    $("fileLabel").textContent = database ? filename : "No file loaded";
+    $("addName").disabled = !database;
+    $("export").disabled = !database;
+    $("disclaimer").disabled = !database;
+    $("deleteName").disabled = !database || selectedIndex < 0;
+  }
+  function renderList(){
+    if(!database) return;
+    const query = $("filter").value.trim().toLowerCase();
+    const matches = database.names.map((entry,index)=>({entry,index}))
+      .filter(x => val(x.entry.name).toLowerCase().includes(query) || arr(x.entry.aliases).some(a=>val(a).toLowerCase().includes(query)));
+    $("nameList").innerHTML = matches.length ? matches.map(({entry,index})=>`
+      <div class="name-item ${index===selectedIndex?"active":""}" data-select="${index}">
+        ${esc(entry.name || "(unnamed entry)")}
+        ${arr(entry.aliases).length ? `<div class="small">${esc(entry.aliases.join(", "))}</div>` : ""}
+      </div>`).join("") : `<div class="empty">No matching names.</div>`;
+    $("nameList").querySelectorAll("[data-select]").forEach(el=>el.addEventListener("click",()=>selectName(Number(el.dataset.select))));
+    updateCount();
+  }
+  function selectName(index){selectedIndex=index;renderList();renderRecord();}
+  function makeName(){
+    return {name:"",aliases:[],origin:"",originalMeaning:"",equivalents:[],sources:[]};
+  }
+  function renderRecord(){
+    if(!database || selectedIndex<0){$("editorTitle").textContent="No name selected";$("recordEditor").innerHTML='<div class="empty">Choose a name from the list, or add a new one.</div>';updateCount();return;}
+    const entry=database.names[selectedIndex];
+    $("editorTitle").textContent=entry.name || "New name";
+    const aliases=arr(entry.aliases);
+    const equivalents=arr(entry.equivalents);
+    const sources=arr(entry.sources);
+    $("recordEditor").innerHTML=`
+      <div class="section-head"><h3>Original name</h3><span class="pill">Entry ${selectedIndex+1} of ${database.names.length}</span></div>
+      ${field("Name",entry.name,"name")}
+      ${field("Aliases (one per line)",aliases.join("\n"),"aliases",true)}
+      ${field("Origin",entry.origin,"origin",true)}
+      ${field("Original meaning",entry.originalMeaning,"originalMeaning",true)}
+      ${sectionTitle("Quenya equivalents","+ Add equivalent","add-equivalent")}
+      <div id="equivalents">${equivalents.map((eq,i)=>renderEquivalent(eq,i)).join("") || '<div class="empty">No equivalents yet.</div>'}</div>
+      ${sectionTitle("Sources","+ Add source","add-source")}
+      <div id="sources">${sources.map((s,i)=>renderSource(s,i)).join("") || '<div class="empty">No sources yet.</div>'}</div>
+      <div class="small">Additional unrecognised fields in your original JSON are preserved when exporting.</div>`;
+    $("recordEditor").querySelectorAll("[data-key]").forEach(el=>el.addEventListener("input",()=>{
+      const key=el.dataset.key;
+      if(key==="aliases") entry.aliases=el.value.split("\n").map(x=>x.trim()).filter(Boolean);
+      else entry[key]=el.value;
+      if(key==="name"){$("editorTitle").textContent=entry.name || "New name";renderList();}
+      markDirty();
+    }));
+    $("recordEditor").querySelectorAll("[data-action]").forEach(el=>el.addEventListener("click",()=>handleAction(el.dataset.action,Number(el.dataset.index),Number(el.dataset.subindex))));
+    bindNestedFields(entry);
+  }
+  function renderEquivalent(eq,i){
+    return `<div class="item-card">
+      <div class="item-head"><strong>Equivalent ${i+1}: ${esc(eq.name||"Unnamed")}</strong><button class="danger" type="button" data-action="remove-equivalent" data-index="${i}">Remove</button></div>
+      ${field("Quenya name",eq.name,`eq.${i}.name`)}
+      ${field("Aliases (one per line)",arr(eq.aliases).join("\n"),`eq.${i}.aliases`,true)}
+      ${field("Interpretation",eq.interpretation,`eq.${i}.interpretation`,true)}
+      ${field("Notes",eq.notes,`eq.${i}.notes`,true)}
+      ${sectionTitle("Components","+ Add component","add-component",i)}
+      <div class="component-list">${arr(eq.components).map((c,j)=>renderComponent(c,i,j)).join("") || '<div class="empty">No components yet.</div>'}</div>
+      ${sectionTitle("Equivalent-specific sources","+ Add source","add-eq-source",i)}
+      <div>${arr(eq.sources).map((s,j)=>renderEqSource(s,i,j)).join("") || '<div class="empty">No equivalent-specific sources.</div>'}</div>
+    </div>`;
+  }
+  function renderComponent(c,i,j){
+    return `<div class="component">
+      <div class="item-head"><strong>Component ${j+1}</strong><button class="danger" type="button" data-action="remove-component" data-index="${i}" data-subindex="${j}">Remove</button></div>
+      <div class="grid2">${field("Language",c.language,`eq.${i}.components.${j}.language`)}${field("Form",c.form,`eq.${i}.components.${j}.form`)}</div>
+      <div class="grid2">${field("Part of speech",c.partOfSpeech,`eq.${i}.components.${j}.partOfSpeech`)}${field("Meaning",c.meaning,`eq.${i}.components.${j}.meaning`)}</div>
+    </div>`;
+  }
+  function renderSource(s,i){
+    if(typeof s==="string") return `<div class="item-card"><div class="item-head"><strong>Source ${i+1}</strong><button class="danger" data-action="remove-source" data-index="${i}" type="button">Remove</button></div>${field("Source text or URL",s,`source.${i}.text`)}</div>`;
+    return `<div class="item-card"><div class="item-head"><strong>Source ${i+1}</strong><button class="danger" data-action="remove-source" data-index="${i}" type="button">Remove</button></div>
+      ${field("Title / description",s.title,`source.${i}.title`)}
+      ${field("URL",s.url,`source.${i}.url`)}</div>`;
+  }
+  function renderEqSource(s,i,j){
+    if(typeof s==="string") return `<div class="item-card"><div class="item-head"><strong>Source ${j+1}</strong><button class="danger" data-action="remove-eq-source" data-index="${i}" data-subindex="${j}" type="button">Remove</button></div>${field("Source text or URL",s,`eqsource.${i}.${j}.text`)}</div>`;
+    return `<div class="item-card"><div class="item-head"><strong>Source ${j+1}</strong><button class="danger" data-action="remove-eq-source" data-index="${i}" data-subindex="${j}" type="button">Remove</button></div>
+      ${field("Title / description",s.title,`eqsource.${i}.${j}.title`)}${field("URL",s.url,`eqsource.${i}.${j}.url`)}</div>`;
+  }
+  function bindNestedFields(entry){
+    $("recordEditor").querySelectorAll("[data-key^='eq.'],[data-key^='source.'],[data-key^='eqsource.']").forEach(el=>el.addEventListener("input",()=>{
+      const p=el.dataset.key.split(".");
+      if(p[0]==="eq"){
+        const eq=entry.equivalents[Number(p[1])];
+        if(p[2]==="aliases") eq.aliases=el.value.split("\n").map(x=>x.trim()).filter(Boolean);
+        else if(p[2]==="components") eq.components[Number(p[3])][p[4]]=el.value;
+        else eq[p[2]]=el.value;
+      }else if(p[0]==="source"){
+        const s=entry.sources[Number(p[1])];
+        if(p[2]==="text" && typeof s==="string") entry.sources[Number(p[1])]=el.value;
+        else s[p[2]]=el.value;
+      }else{
+        const s=entry.equivalents[Number(p[1])].sources[Number(p[2])];
+        if(p[3]==="text" && typeof s==="string") entry.equivalents[Number(p[1])].sources[Number(p[2])]=el.value;
+        else s[p[3]]=el.value;
+      }
+      markDirty();
+    }));
+  }
+  function handleAction(action,i,j){
+    const entry=database.names[selectedIndex];
+    if(action==="add-equivalent") ensureArray(entry,"equivalents").push({name:"",interpretation:"",components:[]});
+    if(action==="remove-equivalent" && confirm("Remove this Quenya equivalent?")) entry.equivalents.splice(i,1);
+    if(action==="add-component") ensureArray(entry.equivalents[i],"components").push({language:"Q.",form:"",partOfSpeech:"",meaning:""});
+    if(action==="remove-component" && confirm("Remove this component?")) entry.equivalents[i].components.splice(j,1);
+    if(action==="add-source") ensureArray(entry,"sources").push({title:"",url:""});
+    if(action==="remove-source" && confirm("Remove this source?")) entry.sources.splice(i,1);
+    if(action==="add-eq-source") ensureArray(entry.equivalents[i],"sources").push({title:"",url:""});
+    if(action==="remove-eq-source" && confirm("Remove this source?")) entry.equivalents[i].sources.splice(j,1);
+    markDirty();renderRecord();renderList();
+  }
+  function loadObject(obj,name){
+    if(!obj || typeof obj!=="object" || !Array.isArray(obj.names)) throw new Error('The JSON must contain a top-level "names" array.');
+    database=obj;filename=name||"names.json";selectedIndex=database.names.length?0:-1;dirty=false;
+    $("filter").value="";$("disclaimer").value=val(database.disclaimer);
+    renderList();renderRecord();setStatus("Database loaded.");
+  }
+  $("fileInput").addEventListener("change",async e=>{
+    const file=e.target.files[0];if(!file)return;
+    try{const parsed=JSON.parse(await file.text());loadObject(parsed,file.name);}
+    catch(err){alert("Could not load this file: "+err.message);}
+  });
+  $("newDatabase").addEventListener("click",()=>{
+    if(database && dirty && !confirm("Discard the unsaved changes currently in the editor?"))return;
+    loadObject({disclaimer:"",names:[]},"names.json");
+  });
+  $("filter").addEventListener("input",renderList);
+  $("disclaimer").addEventListener("input",()=>{if(database){database.disclaimer=$("disclaimer").value;markDirty();}});
+  $("addName").addEventListener("click",()=>{database.names.push(makeName());selectName(database.names.length-1);markDirty();});
+  $("deleteName").addEventListener("click",()=>{
+    if(selectedIndex<0 || !confirm(`Permanently remove "${database.names[selectedIndex].name||"this entry"}" from this edited database?`))return;
+    database.names.splice(selectedIndex,1);selectedIndex=database.names.length?Math.min(selectedIndex,database.names.length-1):-1;markDirty();renderList();renderRecord();
+  });
+  $("export").addEventListener("click",()=>{
+    if(!database)return;
+    const blob=new Blob([JSON.stringify(database,null,2)+"\n"],{type:"application/json"});
+    const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=filename.replace(/\\.json$/i,"")+"_edited.json";a.click();URL.revokeObjectURL(url);
+    dirty=false;setStatus("Exported updated database.");
+  });
+  window.addEventListener("beforeunload",e=>{if(dirty){e.preventDefault();e.returnValue="";}});
+})();
+</script>
+</body>
+</html>
