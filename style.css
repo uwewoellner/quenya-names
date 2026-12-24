@@ -1,110 +1,325 @@
+
+/* =========================
+   GENERAL PAGE
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #f4f0e7;
-    color: #302c25;
+    background:
+        radial-gradient(ellipse at 50% 0%, #172f50 0%, transparent 55%),
+        #071326;
+    color: #e4e3df;
     font-family: Georgia, serif;
     text-align: center;
     margin: 0;
-    padding: 60px 20px;
+    min-height: 100vh;
+    padding: 90px 20px 70px;
+    position: relative;
 }
+
+/* Subtle background stars */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.35;
+    background-image:
+        radial-gradient(1px 1px at 10% 20%, #ffffff 50%, transparent 100%),
+        radial-gradient(1px 1px at 80% 15%, #ffffff 50%, transparent 100%),
+        radial-gradient(1px 1px at 65% 55%, #ffffff 50%, transparent 100%),
+        radial-gradient(1px 1px at 25% 75%, #ffffff 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 90% 85%, #ffffff 50%, transparent 100%),
+        radial-gradient(1px 1px at 45% 35%, #ffffff 50%, transparent 100%),
+        radial-gradient(1px 1px at 5% 90%, #ffffff 50%, transparent 100%);
+    z-index: -1;
+}
+
+
+/* =========================
+   MAIN TITLE
+========================= */
 
 h1 {
-    font-size: 42px;
+    color: #e4d4ad;
+    font-size: 52px;
     font-weight: normal;
-    letter-spacing: 2px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 25px rgba(198, 169, 107, 0.18);
 }
 
-p {
-    color: #777064;
+body > p {
+    color: #aab6c9;
     font-size: 16px;
-}
-
-input {
-    padding: 12px;
-    width: 220px;
-    border: 1px solid #b9ad99;
-    background: #fffdf8;
-    font-size: 15px;
-}
-
-button {
-    padding: 12px 18px;
-    background-color: #514638;
-    color: white;
-    border: none;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #75634c;
-}
-
-/* Quenya name display */
-#result h4 {
-    font-size: 36px;
-    text-align: center;
-    margin-top: 40px;
-    margin-bottom: 5px;
-    font-weight: 600;
-}
-
-#result h4 + p {
-    text-align: center;
-    font-size: 17px;
-    font-style: italic;
-    margin-bottom: 20px;
-}
-
-/* Component breakdown */
-#result ul {
-    display: inline-block;
-    text-align: left;
-    line-height: 1.8;
-    margin-top: 10px;
-}
-
-/* Section headings */
-#result h3 {
-    margin-top: 35px;
-    font-size: 20px;
-    font-weight: normal;
     letter-spacing: 1px;
+    margin-bottom: 38px;
 }
 
-/* Separate alternative equivalents */
-#result h4:not(:first-child) {
-    border-top: 1px solid #d5c9b5;
-    padding-top: 25px;
-}
+
+/* =========================
+   SEARCH AREA
+========================= */
 
 .search-container {
     position: relative;
     display: inline-block;
-    width: 220px;
+    width: 300px;
+    max-width: 100%;
 }
 
 .search-container input {
     width: 100%;
-    box-sizing: border-box;
 }
+
+input {
+    padding: 14px 16px;
+    border: 1px solid #536783;
+    border-radius: 4px;
+    background: #101f35;
+    color: #f0eee8;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder {
+    color: #8997aa;
+}
+
+input:focus {
+    border-color: #c6a96b;
+    box-shadow: 0 0 12px rgba(198, 169, 107, 0.15);
+}
+
+button {
+    padding: 14px 22px;
+    margin-left: 6px;
+    border: 1px solid #c6a96b;
+    border-radius: 4px;
+    background: #c6a96b;
+    color: #071326;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+    background: #e0c58d;
+}
+
+
+/* =========================
+   AUTOCOMPLETE
+========================= */
 
 #suggestions {
     position: absolute;
     top: 100%;
     left: 0;
     width: 100%;
-    background-color: #fffdf8;
-    border: 1px solid #d6cdbd;
+    background: #101f35;
+    border: 1px solid #536783;
     border-top: none;
+    border-radius: 0 0 4px 4px;
     z-index: 10;
     text-align: left;
+    overflow: hidden;
 }
 
 .suggestion {
-    padding: 10px;
+    padding: 12px 14px;
     cursor: pointer;
-    color: #302c25;
+    color: #e4e3df;
+    transition: background 0.2s;
 }
 
 .suggestion:hover {
-    background-color: #eee8dc;
+    background: #203653;
+    color: #e4d4ad;
+}
+
+
+/* =========================
+   SEARCH RESULTS
+========================= */
+
+#result {
+    max-width: 750px;
+    margin: 0 auto;
+    padding-top: 15px;
+}
+
+#result h4 {
+    color: #e4d4ad;
+    font-size: 38px;
+    text-align: center;
+    margin-top: 45px;
+    margin-bottom: 5px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+#result h4 + p {
+    color: #b6c1d1;
+    text-align: center;
+    font-size: 17px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+#result ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 1.9;
+    margin-top: 10px;
+    color: #d0d6df;
+}
+
+#result h3 {
+    color: #c6a96b;
+    margin-top: 38px;
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+#result h4:not(:first-child) {
+    border-top: 1px solid #344760;
+    padding-top: 28px;
+}
+
+
+/* =========================
+   TOP-RIGHT NAME SUGGESTION
+========================= */
+
+.suggestion-menu {
+    position: absolute;
+    top: 22px;
+    right: 28px;
+    z-index: 20;
+}
+
+.suggestion-toggle {
+    background: transparent;
+    border: 1px solid #536783;
+    color: #c6a96b;
+    padding: 9px 14px;
+    margin: 0;
+    font-size: 13px;
+    letter-spacing: 0.3px;
+}
+
+.suggestion-toggle:hover {
+    background: #172b45;
+    border-color: #c6a96b;
+    color: #e4d4ad;
+}
+
+
+/* Questionnaire popup */
+
+.suggestion-panel {
+    display: none;
+    position: absolute;
+    top: 48px;
+    right: 0;
+    width: 320px;
+    max-width: calc(100vw - 32px);
+    padding: 24px;
+    background: #101f35;
+    border: 1px solid #536783;
+    border-radius: 6px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+    text-align: left;
+}
+
+.suggestion-panel.open {
+    display: block;
+}
+
+.suggestion-panel h2 {
+    color: #e4d4ad;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 0 0 10px;
+}
+
+.suggestion-panel p {
+    color: #aab6c9;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.suggestion-panel label {
+    display: block;
+    color: #d5c59f;
+    font-size: 13px;
+    margin: 15px 0 7px;
+}
+
+.suggestion-panel input,
+.suggestion-panel textarea {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #536783;
+    border-radius: 4px;
+    background: #071326;
+    color: #f0eee8;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    resize: vertical;
+}
+
+.suggestion-panel textarea {
+    min-height: 75px;
+}
+
+.suggestion-panel button {
+    width: 100%;
+    margin: 18px 0 0;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+    body {
+        padding: 105px 18px 50px;
+    }
+
+    h1 {
+        font-size: 39px;
+        letter-spacing: 2px;
+    }
+
+    .suggestion-menu {
+        top: 15px;
+        right: 15px;
+    }
+
+    .suggestion-panel {
+        right: -5px;
+    }
+
+    .search-container {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #result h4 {
+        font-size: 31px;
+    }
 }
