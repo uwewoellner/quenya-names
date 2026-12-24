@@ -12,7 +12,7 @@ async function loadNames() {
     return namesData;
 }
 
-// AUTOCOMPLET
+// AUTOCOMPLETE
 document.getElementById("nameInput").addEventListener("input", async function () {
     const input = this.value.trim().toLowerCase();
     const suggestionsDiv = document.getElementById("suggestions");
@@ -52,6 +52,7 @@ document.getElementById("nameInput").addEventListener("input", async function ()
         console.error("Could not load suggestions:", error);
     }
 });
+
 
 // SEARCH
 async function findName() {
@@ -105,5 +106,104 @@ async function findName() {
     } catch (error) {
         alert("Something went wrong while loading the database.");
         console.error(error);
+    }
+}
+
+
+// GOOGLE FORMS SUBMISSION
+
+const googleFormURL =
+    "https://docs.google.com/forms/d/e/1FAIpQLSfO9x5iVDX9MZDmzyrObTdOwK9hq5aEkzemJCQUjCW2D8egkA/formResponse";
+
+let submissionFrame = null;
+
+async function submitSuggestion(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("suggestedName").value.trim();
+    const origin = document.getElementById("suggestedOrigin").value.trim();
+    const meaning = document.getElementById("suggestedMeaning").value.trim();
+    const notes = document.getElementById("suggestedNotes").value.trim();
+
+    const status = document.getElementById("suggestionStatus");
+    const submitButton = event.target.querySelector("button[type='submit']");
+
+    if (!name) {
+        status.textContent = "Please enter a name.";
+        return;
+    }
+
+    status.textContent = "Sending your suggestion...";
+    submitButton.disabled = true;
+
+    try {
+        // Create a hidden frame for the Google Forms response
+        if (!submissionFrame) {
+            submissionFrame = document.createElement("iframe");
+            submissionFrame.name = "essehiroSubmissionFrame";
+            submissionFrame.style.display = "none";
+            submissionFrame.src = "about:blank";
+
+            document.body.appendChild(submissionFrame);
+
+            await new Promise(resolve => {
+                submissionFrame.addEventListener("load", resolve, { once: true });
+            });
+        }
+
+        // Prepare the submission
+        const submission = document.createElement("form");
+
+        submission.method = "POST";
+        submission.action = googleFormURL;
+        submission.target = "essehiroSubmissionFrame";
+        submission.style.display = "none";
+
+        const fields = {
+            "entry.1946290750": name,
+            "entry.299572540": origin,
+            "entry.1388857666": meaning,
+            "entry.1605064169": notes
+        };
+
+        for (const [field, value] of Object.entries(fields)) {
+            const input = document.createElement("input");
+
+            input.type = "hidden";
+            input.name = field;
+            input.value = value;
+
+            submission.appendChild(input);
+        }
+
+        document.body.appendChild(submission);
+
+        // Wait for Google's response to load
+        const responseLoaded = new Promise(resolve => {
+            submissionFrame.addEventListener("load", resolve, { once: true });
+        });
+
+        submission.submit();
+
+        await responseLoaded;
+
+        status.textContent =
+            "Your suggestion has been sent to Google Forms. Thank you!";
+
+        document.getElementById("suggestedName").value = "";
+        document.getElementById("suggestedOrigin").value = "";
+        document.getElementById("suggestedMeaning").value = "";
+        document.getElementById("suggestedNotes").value = "";
+
+        submission.remove();
+
+    } catch (error) {
+        console.error("Suggestion submission failed:", error);
+
+        status.textContent =
+            "Something went wrong. Please try again.";
+
+    } finally {
+        submitButton.disabled = false;
     }
 }
