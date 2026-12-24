@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,7 +9,7 @@
 
 <body>
 
-    <!-- Name suggestion button and questionnaire -->
+    <!-- NAME SUGGESTION MENU -->
     <div class="suggestion-menu">
 
         <button
@@ -29,7 +28,7 @@
                 Help Essehíro grow by suggesting it below.
             </p>
 
-            <form onsubmit="return false;">
+            <form onsubmit="submitSuggestion(event)">
 
                 <label for="suggestedName">Name *</label>
                 <input
@@ -54,8 +53,10 @@
                     id="suggestedNotes"
                     placeholder="Anything else you'd like to add?"></textarea>
 
-                <button type="button" disabled>
-                    Submission coming soon
+                <p id="suggestionStatus" role="status"></p>
+
+                <button type="submit">
+                    Submit suggestion
                 </button>
 
             </form>
@@ -64,13 +65,13 @@
     </div>
 
 
-    <!-- Main heading -->
+    <!-- MAIN HEADING -->
     <h1>Essehíro</h1>
 
     <p>A Quenya Name Archive</p>
 
 
-    <!-- Name search -->
+    <!-- NAME SEARCH -->
     <div class="search-container">
 
         <input
@@ -88,14 +89,13 @@
     </button>
 
 
-    <!-- Search results -->
+    <!-- SEARCH RESULTS -->
     <div id="result"></div>
 
 
-    <!-- Existing website functionality -->
+    <!-- WEBSITE FUNCTIONALITY -->
     <script src="script.js"></script>
 
-    <!-- Suggestion popup functionality -->
     <script>
         function toggleSuggestion() {
             const panel = document.getElementById("suggestionPanel");
