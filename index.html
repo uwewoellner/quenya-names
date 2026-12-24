@@ -3,29 +3,105 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Essehíro</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- Name suggestion button and questionnaire -->
+    <div class="suggestion-menu">
+
+        <button
+            class="suggestion-toggle"
+            type="button"
+            onclick="toggleSuggestion()">
+            ✧ Suggest a name
+        </button>
+
+        <div class="suggestion-panel" id="suggestionPanel">
+
+            <h2>Suggest a name</h2>
+
+            <p>
+                Is your name missing from the archive?
+                Help Essehíro grow by suggesting it below.
+            </p>
+
+            <form onsubmit="return false;">
+
+                <label for="suggestedName">Name *</label>
+                <input
+                    type="text"
+                    id="suggestedName"
+                    placeholder="Your name"
+                    required>
+
+                <label for="suggestedOrigin">Origin</label>
+                <input
+                    type="text"
+                    id="suggestedOrigin"
+                    placeholder="e.g. Germanic, Hebrew, Latin">
+
+                <label for="suggestedMeaning">Meaning</label>
+                <textarea
+                    id="suggestedMeaning"
+                    placeholder="What does the name mean?"></textarea>
+
+                <label for="suggestedNotes">Additional notes</label>
+                <textarea
+                    id="suggestedNotes"
+                    placeholder="Anything else you'd like to add?"></textarea>
+
+                <button type="button" disabled>
+                    Submission coming soon
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+
+
+    <!-- Main heading -->
     <h1>Essehíro</h1>
-    <p>Discover your name in Quenya.</p>
 
-  <div class="search-container">
-    <input
-        type="text"
-        id="nameInput"
-        placeholder="Enter your name"
-        autocomplete="off"
-    >
+    <p>A Quenya Name Archive</p>
 
-    <div id="suggestions"></div>
-</div>
 
-    <button onclick="findName()">Find my name</button>
+    <!-- Name search -->
+    <div class="search-container">
 
+        <input
+            type="text"
+            id="nameInput"
+            placeholder="Enter a name..."
+            autocomplete="off">
+
+        <div id="suggestions"></div>
+
+    </div>
+
+    <button onclick="findName()">
+        Find my name
+    </button>
+
+
+    <!-- Search results -->
     <div id="result"></div>
 
+
+    <!-- Existing website functionality -->
     <script src="script.js"></script>
+
+    <!-- Suggestion popup functionality -->
+    <script>
+        function toggleSuggestion() {
+            const panel = document.getElementById("suggestionPanel");
+            panel.classList.toggle("open");
+        }
+    </script>
+
 </body>
 </html>
