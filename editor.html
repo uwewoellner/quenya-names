@@ -61,11 +61,17 @@ button:disabled{opacity:.45;cursor:not-allowed}
   <aside class="panel sidebar">
     <h2>Database</h2>
     <div class="file-actions">
+      <button id="connectGitHub" type="button">Connect to GitHub</button>
+      <button id="loadGitHub" class="secondary" type="button">Load live database</button>
+      <button id="saveGitHub" type="button" disabled>Save to GitHub</button>
+      <div class="small">Connects securely through your Cloudflare Worker. Your password is kept only in this browser tab.</div>
+    </div>
+    <div class="file-actions">
       <label for="fileInput">Open an existing names.json</label>
       <input id="fileInput" type="file" accept=".json,application/json">
       <button id="newDatabase" class="secondary" type="button">Start an empty database</button>
     </div>
-    <div class="warning">Your file is edited in this browser only. Nothing is uploaded automatically. Export a new JSON file when you're finished.</div>
+    <div class="warning">Changes stay in this editor until you choose “Save to GitHub” or export a JSON copy. Saving updates the live names.json file in your GitHub repository.</div>
     <div class="topbar"><strong id="count">0 names</strong><span class="pill" id="fileLabel">No file loaded</span></div>
     <input id="filter" type="search" placeholder="Search names…">
     <div id="nameList"><div class="empty">Load your names.json to begin.</div></div>
@@ -98,6 +104,43 @@ button:disabled{opacity:.45;cursor:not-allowed}
   let selectedIndex = -1;
   let filename = "names.json";
   let dirty = false;
+  let editorPassword = "";
+  const WORKER_URL = "https://essehiro-api.uwewoellner9560.workers.dev/database";
+
+  async function requestWorker(method, body) {
+    if (!editorPassword) {
+      const entered = prompt("Enter your Essehíro editor password:");
+      if (!entered) return null;
+      editorPassword = entered;
+    }
+
+    const headers = { "X-Editor-Password": editorPassword };
+    if (body !== undefined) headers["Content-Type"] = "application/json";
+
+    let response;
+    try {
+      response = await fetch(WORKER_URL, {
+        method,
+        headers,
+        body: body === undefined ? undefined : JSON.stringify(body)
+      });
+    } catch (error) {
+      throw new Error("Could not reach the Cloudflare Worker. Check that you are using the published GitHub Pages editor, not a preview.");
+    }
+
+    const result = await response.json().catch(() => ({}));
+
+    if (response.status === 401) {
+      editorPassword = "";
+      throw new Error("The editor password was rejected. Choose the action again and re-enter it.");
+    }
+
+    if (!response.ok) {
+      throw new Error(result.error || `The Worker returned an error (${response.status}).`);
+    }
+
+    return result;
+  }
 
   const esc = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
   const val = value => value == null ? "" : String(value);
@@ -119,6 +162,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
     $("fileLabel").textContent = database ? filename : "No file loaded";
     $("addName").disabled = !database;
     $("export").disabled = !database;
+    $("saveGitHub").disabled = !database;
     $("disclaimer").disabled = !database;
     $("deleteName").disabled = !database || selectedIndex < 0;
   }
@@ -245,6 +289,58 @@ button:disabled{opacity:.45;cursor:not-allowed}
     if(database && dirty && !confirm("Discard the unsaved changes currently in the editor?"))return;
     loadObject({disclaimer:"",names:[]},"names.json");
   });
+  $("connectGitHub").addEventListener("click", async () => {
+    const entered = prompt("Enter your Essehíro editor password:");
+    if (!entered) return;
+    editorPassword = entered;
+    setStatus("Testing connection to GitHub…");
+    try {
+      const result = await requestWorker("GET");
+      if (result) {
+        loadObject(result.database, "names.json");
+        setStatus("Connected. Live GitHub database loaded.");
+      }
+    } catch (error) {
+      editorPassword = "";
+      setStatus(error.message);
+      alert(error.message);
+    }
+  });
+
+  $("loadGitHub").addEventListener("click", async () => {
+    if (dirty && !confirm("Discard the unsaved changes currently in the editor and load the live GitHub database?")) return;
+    setStatus("Loading database from GitHub…");
+    try {
+      const result = await requestWorker("GET");
+      if (result) {
+        loadObject(result.database, "names.json");
+        setStatus("Live GitHub database loaded.");
+      }
+    } catch (error) {
+      setStatus(error.message);
+      alert(error.message);
+    }
+  });
+
+  $("saveGitHub").addEventListener("click", async () => {
+    if (!database) {
+      alert("Load a database before saving.");
+      return;
+    }
+    if (!confirm("Save all current changes to the live names.json file on GitHub? This updates the website's database.")) return;
+    setStatus("Saving database to GitHub…");
+    try {
+      const result = await requestWorker("PUT", database);
+      if (result) {
+        dirty = false;
+        setStatus("Successfully saved to GitHub. The live database is updated.");
+      }
+    } catch (error) {
+      setStatus(error.message);
+      alert(error.message);
+    }
+  });
+
   $("filter").addEventListener("input",renderList);
   $("disclaimer").addEventListener("input",()=>{if(database){database.disclaimer=$("disclaimer").value;markDirty();}});
   $("addName").addEventListener("click",()=>{database.names.push(makeName());selectName(database.names.length-1);markDirty();});
