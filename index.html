@@ -3,97 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Essehíro</title>
+    <meta name="description" content="Essehíro is an independent reference archive of Quenya personal names, their meanings, linguistic components and sources.">
+    <title>Essehíro — Quenya Name Archive</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- NAME SUGGESTION MENU -->
-    <div class="suggestion-menu">
+    <header class="site-header">
+        <div class="header-inner">
 
-        <button
-            class="suggestion-toggle"
-            type="button"
-            onclick="toggleSuggestion()">
-            ✧ Suggest a name
-        </button>
+            <a class="brand" href="./" aria-label="Essehíro home">
+                <img src="tengwar-logo.png" alt="" class="site-logo">
+                <span class="brand-copy">
+                    <span class="brand-name">Essehíro</span>
+                    <span class="brand-subtitle">QUENYA NAME ARCHIVE</span>
+                </span>
+            </a>
 
-        <div class="suggestion-panel" id="suggestionPanel">
-
-            <h2>Suggest a name</h2>
-
-            <p>
-                Is your name missing from the archive?
-                Help Essehíro grow by suggesting it below.
-            </p>
-
-            <form onsubmit="submitSuggestion(event)">
-
-                <label for="suggestedName">Name *</label>
-                <input
-                    type="text"
-                    id="suggestedName"
-                    placeholder="Your name"
-                    required>
-
-                <label for="suggestedOrigin">Origin</label>
-                <input
-                    type="text"
-                    id="suggestedOrigin"
-                    placeholder="e.g. Germanic, Hebrew, Latin">
-
-                <label for="suggestedMeaning">Meaning</label>
-                <textarea
-                    id="suggestedMeaning"
-                    placeholder="What does the name mean?"></textarea>
-
-                <label for="suggestedNotes">Additional notes</label>
-                <textarea
-                    id="suggestedNotes"
-                    placeholder="Anything else you'd like to add?"></textarea>
-
-                <p id="suggestionStatus" role="status"></p>
-
-                <button type="submit">
-                    Submit suggestion
+            <div class="suggestion-menu">
+                <button
+                    class="suggestion-toggle"
+                    type="button"
+                    onclick="toggleSuggestion()">
+                    Suggest a name
                 </button>
 
-            </form>
+                <div class="suggestion-panel" id="suggestionPanel">
+                    <h2>Suggest a name</h2>
+
+                    <p>
+                        Is your name missing from the archive?
+                        Help Essehíro grow by suggesting it below.
+                    </p>
+
+                    <form onsubmit="submitSuggestion(event)">
+                        <label for="suggestedName">Name *</label>
+                        <input
+                            type="text"
+                            id="suggestedName"
+                            placeholder="Your name"
+                            required>
+
+                        <label for="suggestedOrigin">Origin</label>
+                        <input
+                            type="text"
+                            id="suggestedOrigin"
+                            placeholder="e.g. Germanic, Hebrew, Latin">
+
+                        <label for="suggestedMeaning">Meaning</label>
+                        <textarea
+                            id="suggestedMeaning"
+                            placeholder="What does the name mean?"></textarea>
+
+                        <label for="suggestedNotes">Additional notes</label>
+                        <textarea
+                            id="suggestedNotes"
+                            placeholder="Anything else you'd like to add?"></textarea>
+
+                        <p id="suggestionStatus" role="status"></p>
+
+                        <button type="submit">
+                            Submit suggestion
+                        </button>
+                    </form>
+                </div>
+            </div>
 
         </div>
-    </div>
+    </header>
 
 
-    <!-- MAIN HEADING -->
-    <h1>Essehíro</h1>
+    <main class="main-content">
 
-    <p>A Quenya Name Archive</p>
+        <section class="intro">
+            <p class="eyebrow">LANGUAGE · ONOMASTICS · QUENYA</p>
 
+            <h1>A reference archive of Quenya names.</h1>
 
-    <!-- NAME SEARCH -->
-    <div class="search-container">
-
-        <input
-            type="text"
-            id="nameInput"
-            placeholder="Enter a name..."
-            autocomplete="off">
-
-        <div id="suggestions"></div>
-
-    </div>
-
-    <button onclick="findName()">
-        Find my name
-    </button>
+            <p class="intro-text">
+                Explore personal names through their meanings,
+                linguistic origins and proposed Quenya equivalents.
+                Each entry brings together interpretations,
+                component analyses and research sources.
+            </p>
+        </section>
 
 
-    <!-- SEARCH RESULTS -->
-    <div id="result"></div>
+        <section class="search-section" aria-label="Name archive search">
+
+            <label class="search-label" for="nameInput">
+                SEARCH THE ARCHIVE
+            </label>
+
+            <div class="search-row">
+
+                <div class="search-container">
+                    <input
+                        type="text"
+                        id="nameInput"
+                        placeholder="Enter a personal name..."
+                        autocomplete="off">
+
+                    <div id="suggestions"></div>
+                </div>
+
+                <button
+                    class="search-button"
+                    type="button"
+                    onclick="findName()">
+                    Search archive
+                </button>
+
+            </div>
+
+            <p class="search-hint">
+                Search by original name or available alternative spelling.
+            </p>
+
+        </section>
 
 
-    <!-- WEBSITE FUNCTIONALITY -->
+        <section class="results-section" aria-label="Search results">
+            <div id="result" aria-live="polite"></div>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <p>ESSEHÍRO · AN INDEPENDENT QUENYA NAME REFERENCE PROJECT</p>
+    </footer>
+
+
     <script src="script.js"></script>
 
     <script>
