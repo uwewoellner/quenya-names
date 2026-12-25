@@ -110,12 +110,11 @@ async function findName() {
 }
 
 
+
 // GOOGLE FORMS SUBMISSION
 
 const googleFormURL =
     "https://docs.google.com/forms/d/e/1FAIpQLSfO9x5iVDX9MZDmzyrObTdOwK9hq5aEkzemJCQUjCW2D8egkA/formResponse";
-
-let submissionFrame = null;
 
 async function submitSuggestion(event) {
     event.preventDefault();
@@ -126,84 +125,44 @@ async function submitSuggestion(event) {
     const notes = document.getElementById("suggestedNotes").value.trim();
 
     const status = document.getElementById("suggestionStatus");
-    const submitButton = event.target.querySelector("button[type='submit']");
+    const button = event.target.querySelector("button[type='submit']");
 
     if (!name) {
         status.textContent = "Please enter a name.";
         return;
     }
 
+    button.disabled = true;
     status.textContent = "Sending your suggestion...";
-    submitButton.disabled = true;
+
+    const formData = new URLSearchParams();
+
+    formData.append("entry.1946290750", name);
+    formData.append("entry.299572540", origin);
+    formData.append("entry.1388857666", meaning);
+    formData.append("entry.1605064169", notes);
 
     try {
-        // Create a hidden frame for the Google Forms response
-        if (!submissionFrame) {
-            submissionFrame = document.createElement("iframe");
-            submissionFrame.name = "essehiroSubmissionFrame";
-            submissionFrame.style.display = "none";
-            submissionFrame.src = "about:blank";
-
-            document.body.appendChild(submissionFrame);
-
-            await new Promise(resolve => {
-                submissionFrame.addEventListener("load", resolve, { once: true });
-            });
-        }
-
-        // Prepare the submission
-        const submission = document.createElement("form");
-
-        submission.method = "POST";
-        submission.action = googleFormURL;
-        submission.target = "essehiroSubmissionFrame";
-        submission.style.display = "none";
-
-        const fields = {
-            "entry.1946290750": name,
-            "entry.299572540": origin,
-            "entry.1388857666": meaning,
-            "entry.1605064169": notes
-        };
-
-        for (const [field, value] of Object.entries(fields)) {
-            const input = document.createElement("input");
-
-            input.type = "hidden";
-            input.name = field;
-            input.value = value;
-
-            submission.appendChild(input);
-        }
-
-        document.body.appendChild(submission);
-
-        // Wait for Google's response to load
-        const responseLoaded = new Promise(resolve => {
-            submissionFrame.addEventListener("load", resolve, { once: true });
+        await fetch(googleFormURL, {
+            method: "POST",
+            mode: "no-cors",
+            body: formData
         });
 
-        submission.submit();
-
-        await responseLoaded;
-
         status.textContent =
-            "Your suggestion has been sent to Google Forms. Thank you!";
+            "Your submission was sent! Thank you for helping Essehíro grow.";
 
         document.getElementById("suggestedName").value = "";
         document.getElementById("suggestedOrigin").value = "";
         document.getElementById("suggestedMeaning").value = "";
         document.getElementById("suggestedNotes").value = "";
 
-        submission.remove();
-
     } catch (error) {
-        console.error("Suggestion submission failed:", error);
+        console.error("Submission error:", error);
 
         status.textContent =
             "Something went wrong. Please try again.";
-
-    } finally {
-        submitButton.disabled = false;
     }
+
+    button.disabled = false;
 }
