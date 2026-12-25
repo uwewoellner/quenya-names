@@ -1561,6 +1561,14 @@
       "eq.0.components.1.partOfSpeech": "suf.",
       "eq.0.components.1.meaning": "ancient name suffix (usually masculine)",
       "eq.0.interpretation": "The Warrior Of Old"
+    },
+    {
+      "name": "james",
+      "aliases": [],
+      "origin": "",
+      "originalMeaning": "",
+      "equivalents": [],
+      "sources": []
     }
   ]
 }
